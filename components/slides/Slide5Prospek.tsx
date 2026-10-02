@@ -1,5 +1,4 @@
-import React from "react";
-import { SlideContainer, SwissGrid, SwissHeader } from "../ui/SlideComponents";
+import { SlideContainer, SwissGrid } from "../ui/SlideComponents";
 
 export default function Slide5Prospek() {
   const prospek = [
@@ -9,34 +8,30 @@ export default function Slide5Prospek() {
     "RSU Ummi Athaya",
     "PMI Tubaba",
     "RSUD Sumber Sari Bantul",
-    "RSU Muhammadiyah"
+    "RSU Muhammadiyah",
   ];
 
   return (
     <SlideContainer>
-      <SwissGrid className="grid grid-cols-1 md:grid-cols-12 grid-rows-6">
-        <div className="md:col-span-12 row-span-1">
-          <SwissHeader
-            title="Daftar Prospek"
-            subtitle="Target rumah sakit dan klinik selanjutnya"
-          />
-        </div>
-
-        <div className="md:col-span-12 row-span-5 p-6 md:p-12 flex flex-col justify-start bg-surface overflow-y-auto">
-          <div className="w-full max-w-4xl mx-auto flex flex-col gap-4">
+      <SwissGrid>
+        <div className="min-h-0 flex-1 overflow-y-auto bg-surface p-5 sm:p-8 md:p-12">
+          <div className="mx-auto grid w-full max-w-5xl gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {prospek.map((item, index) => (
-              <div
-                key={index}
-                className="flex items-center gap-4 bg-background border border-border p-5 md:p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow group"
+              <article
+                key={item}
+                className="group flex min-h-36 flex-col justify-between border border-border bg-background p-5 transition-colors hover:border-accent md:min-h-44 md:p-6"
               >
-                <div className="flex shrink-0 items-center justify-center w-10 h-10 md:w-12 md:h-12 bg-surface border border-border rounded-full text-accent font-mono font-bold text-base md:text-lg group-hover:bg-accent group-hover:text-primary transition-colors">
-                  {index + 1}
+                <div className="flex items-start justify-between">
+                  <span className="font-mono text-2xl font-semibold tracking-[-0.08em] text-accent">{String(index + 1).padStart(2, "0")}</span>
+                  <span className="h-2 w-2 rounded-full bg-accent transition-transform group-hover:scale-150" />
                 </div>
-                <h3 className="font-body text-lg md:text-2xl text-text-primary group-hover:text-secondary transition-colors">
-                  {item}
-                </h3>
-              </div>
+                <h3 className="mt-8 max-w-[16rem] font-display text-xl font-medium leading-tight text-text-primary md:text-2xl">{item}</h3>
+              </article>
             ))}
+            <div className="flex min-h-36 flex-col justify-between border border-dashed border-accent bg-accent/5 p-5 md:min-h-44 md:p-6">
+              <span className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-accent">Langkah berikutnya</span>
+              <p className="max-w-[15rem] font-display text-lg font-medium leading-tight text-text-primary">Bangun percakapan menjadi transaksi.</p>
+            </div>
           </div>
         </div>
       </SwissGrid>

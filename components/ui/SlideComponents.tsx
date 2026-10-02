@@ -14,11 +14,10 @@ export function SlideContainer({ children, className }: { children: React.ReactN
   );
 }
 
-// Swiss Grid Wrapper - No rounded corners, solid borders
 export function SwissGrid({ children, className }: { children: React.ReactNode, className?: string }) {
   return (
     <div className={cn(
-      "w-full h-full bg-background flex flex-col swiss-border",
+      "w-full h-full overflow-hidden bg-background flex flex-col swiss-border",
       className
     )}>
       {children}
@@ -26,19 +25,47 @@ export function SwissGrid({ children, className }: { children: React.ReactNode, 
   );
 }
 
-// Header specifically for the Swiss Layout
-export function SwissHeader({ title, subtitle, rightElement }: { title: string, subtitle?: string, rightElement?: React.ReactNode }) {
+export function SwissHeader({
+  title,
+  subtitle,
+  rightElement,
+  inverted = false,
+}: {
+  title: string,
+  subtitle?: string,
+  rightElement?: React.ReactNode,
+  inverted?: boolean,
+}) {
   return (
-    <div className="w-full flex justify-between items-center px-6 py-4 swiss-border-b">
-      <div className="flex gap-4 items-baseline">
-        <h2 className="text-xl md:text-2xl font-display font-medium uppercase tracking-tighter text-text-primary">{title}</h2>
-        {subtitle && <p className="text-text-secondary font-mono text-sm hidden md:block font-semibold">{subtitle}</p>}
+    <header className={cn(
+      "relative flex min-h-[5.5rem] shrink-0 items-center justify-center border-b px-6 py-4 text-center md:min-h-[6rem]",
+      inverted ? "border-surface/15 bg-secondary" : "border-border bg-background"
+    )}>
+      <div>
+        <h2 className={cn(
+          "font-display text-xl font-medium uppercase tracking-[-0.04em] md:text-2xl",
+          inverted ? "text-surface" : "text-text-primary"
+        )}>
+          {title}
+        </h2>
+        {subtitle && (
+          <p className={cn(
+            "mt-1 font-mono text-[0.65rem] font-semibold uppercase tracking-[0.16em] md:text-xs",
+            inverted ? "text-surface/60" : "text-text-secondary"
+          )}>
+            {subtitle}
+          </p>
+        )}
       </div>
       {rightElement && (
-        <div className="font-mono text-sm text-text-primary font-semibold">
+        <div className={cn(
+          "absolute right-6 hidden font-mono text-sm font-semibold md:block",
+          inverted ? "text-surface" : "text-text-primary"
+        )}>
           {rightElement}
         </div>
       )}
-    </div>
+      <span className="absolute bottom-0 left-1/2 h-0.5 w-10 -translate-x-1/2 bg-accent" />
+    </header>
   );
 }

@@ -2,7 +2,7 @@ export const reportData = {
   header: {
     title: "Laporan Penjualan",
     semester: "Semester 2",
-    period: "Bulan Agustus 2026",
+    period: "Bulan September 2026",
     division: "Marketing",
     area: "Lampung 1",
     author: "Rio Iswadi",

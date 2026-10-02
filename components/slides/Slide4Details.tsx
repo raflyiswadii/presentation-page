@@ -1,8 +1,10 @@
-import React from "react";
-import { SlideContainer, SwissGrid, SwissHeader } from "../ui/SlideComponents";
+import { useMemo } from "react";
+import { SlideContainer, SwissGrid } from "../ui/SlideComponents";
+
+const formatIDR = (value: number) => new Intl.NumberFormat("id-ID").format(value);
 
 export default function Slide4Details() {
-  const transactionData = [
+  const transactionData = useMemo(() => [
     { pic: "RIO", hospital: "RS GRIYA MEDIKA DOMPET DHUAFA", date: "03/08", no: "202608-001701", amount: 8806740 },
     { pic: "RIO", hospital: "RS GRIYA MEDIKA DOMPET DHUAFA", date: "04/08", no: "202608-001717", amount: 4084800 },
     { pic: "RIO", hospital: "RS GRIYA MEDIKA DOMPET DHUAFA", date: "14/08", no: "202608-001835", amount: 9590400 },
@@ -80,42 +82,32 @@ export default function Slide4Details() {
     { pic: "RIO", hospital: "UTD Dinkes Mesuji", date: "03/08", no: "202608-001896", amount: 88039650 },
     { pic: "RIO", hospital: "UTD PMI BANDAR LAMPUNG", date: "03/08", no: "202608-001709", amount: 2359993 },
     { pic: "RIO", hospital: "UTD PMI BANDAR LAMPUNG", date: "31/08", no: "202608-001932", amount: 290145 },
-  ];
-
-  const formatIDR = (val: number) => {
-    return new Intl.NumberFormat('id-ID').format(val);
-  };
+  ], []);
 
   return (
     <SlideContainer>
-      <SwissGrid className="grid grid-cols-1 md:grid-cols-12 grid-rows-6 bg-background">
-        <div className="md:col-span-12 row-span-1">
-          <SwissHeader
-            title="Rincian Transaksi"
-            subtitle="Detail transaksi berdasarkan rumah sakit"
-          />
-        </div>
-
-        <div className="md:col-span-12 row-span-5 p-6 md:p-12 flex flex-col justify-start bg-surface overflow-hidden">
-          <div className="w-full h-full overflow-y-auto">
-            <table className="w-full text-left border-collapse text-sm md:text-base">
-              <thead className="sticky top-0 bg-surface shadow-[0_1px_0_var(--color-border)] z-10">
-                <tr className="text-text-secondary font-mono uppercase tracking-wider font-semibold">
-                  <th className="py-3 px-2">PIC</th>
-                  <th className="py-3 px-2">Rumah Sakit</th>
-                  <th className="py-3 px-2">Tanggal</th>
-                  <th className="py-3 px-2">No.</th>
-                  <th className="py-3 px-2 text-right">Nominal</th>
+      <SwissGrid>
+        <div className="min-h-0 flex-1 overflow-hidden bg-surface p-4 sm:p-6 md:p-10">
+          <div className="h-full overflow-auto border border-border bg-background">
+            <table className="w-full min-w-[44rem] border-collapse text-sm">
+              <caption className="sr-only">Daftar rincian transaksi bulan Agustus 2026</caption>
+              <thead className="sticky top-0 z-10 bg-secondary text-primary">
+                <tr className="font-mono text-[0.65rem] uppercase tracking-[0.14em] text-surface/70">
+                  <th className="px-4 py-4 text-left font-semibold">PIC</th>
+                  <th className="px-4 py-4 text-left font-semibold">Rumah Sakit</th>
+                  <th className="px-4 py-4 text-left font-semibold">Tanggal</th>
+                  <th className="px-4 py-4 text-left font-semibold">No.</th>
+                  <th className="px-4 py-4 text-right font-semibold">Nominal</th>
                 </tr>
               </thead>
               <tbody className="font-mono">
-                {transactionData.map((row, i) => (
-                  <tr key={i} className="border-b border-border/30 hover:bg-black/5 transition-colors">
-                    <td className="py-3 px-2 text-text-primary">{row.pic}</td>
-                    <td className="py-3 px-2 text-text-primary font-display font-medium text-sm md:text-base truncate max-w-[150px] md:max-w-none">{row.hospital}</td>
-                    <td className="py-3 px-2 text-text-secondary">{row.date}</td>
-                    <td className="py-3 px-2 text-text-secondary text-xs md:text-sm">{row.no}</td>
-                    <td className="py-3 px-2 text-right text-text-primary font-medium">{formatIDR(row.amount)}</td>
+                {transactionData.map((row, index) => (
+                  <tr key={row.no} className="border-b border-border/70 transition-colors hover:bg-accent/5">
+                    <td className="px-4 py-3 text-xs font-semibold text-accent">{String(index + 1).padStart(2, "0")}</td>
+                    <td className="max-w-[20rem] px-4 py-3 font-display text-sm font-medium text-text-primary">{row.hospital}</td>
+                    <td className="px-4 py-3 text-text-secondary">{row.date}</td>
+                    <td className="px-4 py-3 text-xs text-text-secondary">{row.no}</td>
+                    <td className="px-4 py-3 text-right font-semibold tabular-nums text-text-primary">Rp {formatIDR(row.amount)}</td>
                   </tr>
                 ))}
               </tbody>

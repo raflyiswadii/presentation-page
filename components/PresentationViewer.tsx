@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { reportData } from "@/lib/data";
@@ -9,18 +9,25 @@ import Image from "next/image";
 import Slide1Intro from "./slides/Slide1Intro";
 import Slide2Omset from "./slides/Slide2Omset";
 import Slide3OmsetChart from "./slides/Slide3OmsetChart";
-import Slide4Details from "./slides/Slide4Details";
-import Slide5Prospek from "./slides/Slide5Prospek";
+import SlideTransactionPage from "./slides/SlideTransactionPage";
+import SlideOffers from "./slides/SlideOffers";
+import SlideSummary from "./slides/SlideSummary";
 import Slide6Closing from "./slides/Slide6Closing";
+import { septemberOffers, septemberTransactionPages } from "@/lib/septemberReport";
 
 const slides = [
-  <Slide1Intro key="s1" />,
-  <Slide2Omset key="s2" />,
-  <Slide3OmsetChart key="s3" />,
-  <Slide4Details key="s4" />,
-  <Slide5Prospek key="s5" />,
-  <Slide6Closing key="s6" />
+  { content: <Slide1Intro />, header: null },
+  { content: <Slide2Omset />, header: { title: "Omset Penjualan", subtitle: "Rincian Nominal per Minggu" } },
+  { content: <Slide3OmsetChart />, header: { title: "Grafik Penjualan", subtitle: "Tren Omset per Minggu" } },
+  ...septemberTransactionPages.map((transactions, index) => ({
+    content: <SlideTransactionPage transactions={transactions} pageNumber={index + 1} />,
+    header: { title: `Rincian Transaksi ${index + 1}`, subtitle: "Transaksi September 2026" },
+  })),
+  { content: <SlideSummary />, header: { title: "Ringkasan Pencapaian", subtitle: "Target dan omzet September 2026" } },
+  { content: <SlideOffers offers={septemberOffers} />, header: { title: "Penawaran Bulan September", subtitle: "Daftar fasilitas kesehatan yang ditawarkan" } },
+  { content: <Slide6Closing />, header: null },
 ];
+
 
 const swipeConfidenceThreshold = 10000;
 const swipePower = (offset: number, velocity: number) => {
@@ -71,18 +78,27 @@ export default function PresentationViewer() {
     })
   };
 
+  const activeHeader = slides[currentSlide].header;
+
   return (
     <div className="h-screen min-h-0 bg-background text-text-primary flex flex-col overflow-hidden">
-
-      {/* Global Header — flex-shrink-0 agar tidak ditekan konten */}
-      <div className="flex-shrink-0 w-full px-4 md:px-6 py-3 md:py-4 flex justify-between items-center z-20 text-text-primary swiss-border-b">
-        <div className="flex gap-3 items-center">
-          <Image src="/logo-icon.jpg" alt="Hatiga Logo" width={36} height={36} className="rounded-full shadow-sm md:w-12 md:h-12" />
-          <h1 className="font-display font-medium uppercase tracking-tighter text-base md:text-xl leading-tight">Laporan<br/>Penjualan.</h1>
-        </div>
-        <div className="text-right font-mono text-xs md:text-sm uppercase">
-          {reportData.header.division} Div<br/>
-          {reportData.header.area}
+      <div className="flex-shrink-0 w-full px-4 md:px-6 py-3 md:py-4 flex items-center z-20 text-text-primary swiss-border-b">
+        <div className="flex w-full items-center justify-between gap-6">
+          <div className="flex shrink-0 gap-3 items-center">
+            <Image src="/logo-icon.jpg" alt="Hatiga Logo" width={36} height={36} className="rounded-full shadow-sm md:w-12 md:h-12" />
+            <h1 className="font-display font-medium uppercase tracking-tighter text-base md:text-xl leading-tight">Laporan<br/>Penjualan.</h1>
+          </div>
+          {activeHeader && (
+            <div className="absolute left-1/2 hidden -translate-x-1/2 text-center md:block">
+              <p className="font-display text-lg font-medium uppercase tracking-[-0.04em] text-text-primary md:text-xl">{activeHeader.title}</p>
+              <p className="mt-1 font-mono text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-text-secondary">{activeHeader.subtitle}</p>
+              <span className="absolute -bottom-4 left-1/2 h-0.5 w-8 -translate-x-1/2 bg-accent" />
+            </div>
+          )}
+          <div className="shrink-0 text-right font-mono text-xs uppercase md:text-sm">
+            {reportData.header.division} Div<br/>
+            {reportData.header.area}
+          </div>
         </div>
       </div>
 
@@ -102,7 +118,7 @@ export default function PresentationViewer() {
             drag="x"
             dragConstraints={{ left: 0, right: 0 }}
             dragElastic={1}
-            onDragEnd={(e, { offset, velocity }) => {
+            onDragEnd={(_, { offset, velocity }) => {
               const swipe = swipePower(offset.x, velocity.x);
 
               if (swipe < -swipeConfidenceThreshold) {
@@ -113,7 +129,7 @@ export default function PresentationViewer() {
             }}
             className="absolute w-full h-full cursor-grab active:cursor-grabbing"
           >
-            {slides[currentSlide]}
+            {slides[currentSlide].content}
           </motion.div>
         </AnimatePresence>
       </div>
