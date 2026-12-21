@@ -1,0 +1,22 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Containerfile.dev
+    container_name: presentation-page-dev
+    working_dir: /app
+    ports:
+      - "3000:3000"
+    volumes:
+      # Source is read from the Windows bind mount at /src and mirrored into
+      # /app (container filesystem) by scripts/dev.sh, where file watching works.
+      - .:/src
+      - node_modules:/app/node_modules
+      - next_cache:/app/.next
+    environment:
+      - NEXT_TELEMETRY_DISABLED=1
+    command: sh /src/scripts/dev.sh
+
+volumes:
+  node_modules:
+  next_cache:
