@@ -1,4 +1,5 @@
 import PresentationViewer, { type DeckSlide } from "@/components/deck/PresentationViewer";
+import CoverSlide from "@/components/slides/CoverSlide";
 import { StijlBlock, StijlFrame, StijlLabel } from "@/components/ui/StijlBlock";
 import { annualReport } from "@/lib/annualReport";
 
@@ -17,25 +18,7 @@ export default function Home() {
       key: "demo-cover",
       section: "Cover",
       title: "Laporan Penjualan 2026",
-      content: (
-        <StijlFrame className="p-4 md:p-8">
-          <StijlBlock tone="red" className="flex flex-1 items-center">
-            <h1 className="font-display text-5xl font-bold uppercase leading-none tracking-tighter md:text-8xl">
-              Laporan
-              <br />
-              Penjualan
-            </h1>
-          </StijlBlock>
-          <div className="mt-2 grid flex-1 grid-cols-2 gap-2">
-            <StijlBlock tone="blue" className="flex items-end">
-              <p className="font-display text-4xl font-bold md:text-6xl">2026</p>
-            </StijlBlock>
-            <StijlBlock tone="yellow" className="flex items-end">
-              <StijlLabel>Rio Iswadi</StijlLabel>
-            </StijlBlock>
-          </div>
-        </StijlFrame>
-      ),
+      content: <CoverSlide report={annualReport} />,
     },
     {
       key: "demo-january",
