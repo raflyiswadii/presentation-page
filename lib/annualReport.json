@@ -1,0 +1,6169 @@
+{
+  "year": 2026,
+  "targetMonthly": 2166666667,
+  "targetAnnual": 26000000000,
+  "achievedAnnual": 4851198801,
+  "months": [
+    {
+      "month": 1,
+      "name": "Januari",
+      "total": 375516616,
+      "count": 61,
+      "weeklyTotals": [
+        8574750,
+        0,
+        51256192,
+        314076174,
+        1609500
+      ],
+      "transactions": [
+        {
+          "no": "202601-000023",
+          "pic": "RIO",
+          "hospital": "Ibu Aai (RSUD A. Yani)",
+          "date": "06/01",
+          "day": 6,
+          "amount": 3252300
+        },
+        {
+          "no": "202601-000138",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "20/01",
+          "day": 20,
+          "amount": 6029520
+        },
+        {
+          "no": "202601-000146",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "21/01",
+          "day": 21,
+          "amount": 512820
+        },
+        {
+          "no": "202601-000147",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "21/01",
+          "day": 21,
+          "amount": 3800640
+        },
+        {
+          "no": "202601-000148",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "21/01",
+          "day": 21,
+          "amount": 2453100
+        },
+        {
+          "no": "202601-000149",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "21/01",
+          "day": 21,
+          "amount": 33809490
+        },
+        {
+          "no": "202601-000150",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "21/01",
+          "day": 21,
+          "amount": 800032
+        },
+        {
+          "no": "202601-000151",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "21/01",
+          "day": 21,
+          "amount": 774225
+        },
+        {
+          "no": "202601-000152",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "22/01",
+          "day": 22,
+          "amount": 37703370
+        },
+        {
+          "no": "202601-000153",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "21/01",
+          "day": 21,
+          "amount": 268065
+        },
+        {
+          "no": "202601-000154",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "21/01",
+          "day": 21,
+          "amount": 732600
+        },
+        {
+          "no": "202601-000155",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "21/01",
+          "day": 21,
+          "amount": 2075700
+        },
+        {
+          "no": "202601-000172",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "23/01",
+          "day": 23,
+          "amount": 111000
+        },
+        {
+          "no": "202601-000173",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "23/01",
+          "day": 23,
+          "amount": 3585300
+        },
+        {
+          "no": "202601-000174",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "23/01",
+          "day": 23,
+          "amount": 93240
+        },
+        {
+          "no": "202601-000175",
+          "pic": "RIO",
+          "hospital": "RS Umum Daerah Pesawaran",
+          "date": "23/01",
+          "day": 23,
+          "amount": 2442555
+        },
+        {
+          "no": "202601-000176",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "23/01",
+          "day": 23,
+          "amount": 918192
+        },
+        {
+          "no": "202601-000177",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "24/01",
+          "day": 24,
+          "amount": 2797200
+        },
+        {
+          "no": "202601-000178",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "24/01",
+          "day": 24,
+          "amount": 119880
+        },
+        {
+          "no": "202601-000179",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "23/01",
+          "day": 23,
+          "amount": 2541900
+        },
+        {
+          "no": "202601-000180",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "26/01",
+          "day": 26,
+          "amount": 34511287
+        },
+        {
+          "no": "202601-000181",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "26/01",
+          "day": 26,
+          "amount": 3154620
+        },
+        {
+          "no": "202601-000182",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "26/01",
+          "day": 26,
+          "amount": 1863690
+        },
+        {
+          "no": "202601-000183",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "26/01",
+          "day": 26,
+          "amount": 1198800
+        },
+        {
+          "no": "202601-000184",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "26/01",
+          "day": 26,
+          "amount": 2886000
+        },
+        {
+          "no": "202601-000185",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "26/01",
+          "day": 26,
+          "amount": 3660336
+        },
+        {
+          "no": "202601-000186",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "26/01",
+          "day": 26,
+          "amount": 6246178
+        },
+        {
+          "no": "202601-000187",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "26/01",
+          "day": 26,
+          "amount": 5452741
+        },
+        {
+          "no": "202601-000188",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "26/01",
+          "day": 26,
+          "amount": 308025
+        },
+        {
+          "no": "202601-000189",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "26/01",
+          "day": 26,
+          "amount": 5766134
+        },
+        {
+          "no": "202601-000190",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "26/01",
+          "day": 26,
+          "amount": 6415431
+        },
+        {
+          "no": "202601-000191",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "26/01",
+          "day": 26,
+          "amount": 10012200
+        },
+        {
+          "no": "202601-000192",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "26/01",
+          "day": 26,
+          "amount": 120768
+        },
+        {
+          "no": "202601-000193",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "26/01",
+          "day": 26,
+          "amount": 58158450
+        },
+        {
+          "no": "202601-000194",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "27/01",
+          "day": 27,
+          "amount": 710400
+        },
+        {
+          "no": "202601-000195",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "27/01",
+          "day": 27,
+          "amount": 16400250
+        },
+        {
+          "no": "202601-000196",
+          "pic": "RIO",
+          "hospital": "RSU  KARTINI",
+          "date": "27/01",
+          "day": 27,
+          "amount": 999000
+        },
+        {
+          "no": "202601-000197",
+          "pic": "RIO",
+          "hospital": "RSU  KARTINI",
+          "date": "27/01",
+          "day": 27,
+          "amount": 1609500
+        },
+        {
+          "no": "202601-000198",
+          "pic": "RIO",
+          "hospital": "RSU  KARTINI",
+          "date": "27/01",
+          "day": 27,
+          "amount": 1198800
+        },
+        {
+          "no": "202601-000199",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "27/01",
+          "day": 27,
+          "amount": 3831831
+        },
+        {
+          "no": "202601-000200",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "27/01",
+          "day": 27,
+          "amount": 8672208
+        },
+        {
+          "no": "202601-000201",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "27/01",
+          "day": 27,
+          "amount": 688200
+        },
+        {
+          "no": "202601-000202",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "27/01",
+          "day": 27,
+          "amount": 4095900
+        },
+        {
+          "no": "202601-000203",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "28/01",
+          "day": 28,
+          "amount": 3041400
+        },
+        {
+          "no": "202601-000204",
+          "pic": "RIO",
+          "hospital": "RSU BELLEZA",
+          "date": "27/01",
+          "day": 27,
+          "amount": 1259850
+        },
+        {
+          "no": "202601-000205",
+          "pic": "RIO",
+          "hospital": "RSU BELLEZA",
+          "date": "27/01",
+          "day": 27,
+          "amount": 1044510
+        },
+        {
+          "no": "202601-000207",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "28/01",
+          "day": 28,
+          "amount": 2018379
+        },
+        {
+          "no": "202601-000208",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "28/01",
+          "day": 28,
+          "amount": 32775525
+        },
+        {
+          "no": "202601-000209",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "28/01",
+          "day": 28,
+          "amount": 27322650
+        },
+        {
+          "no": "202601-000210",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "28/01",
+          "day": 28,
+          "amount": 5452875
+        },
+        {
+          "no": "202601-000211",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "28/01",
+          "day": 28,
+          "amount": 551947
+        },
+        {
+          "no": "202601-000212",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "28/01",
+          "day": 28,
+          "amount": 1055610
+        },
+        {
+          "no": "202601-000213",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "28/01",
+          "day": 28,
+          "amount": 749250
+        },
+        {
+          "no": "202601-000214",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "28/01",
+          "day": 28,
+          "amount": 1630368
+        },
+        {
+          "no": "202601-000215",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "28/01",
+          "day": 28,
+          "amount": 1670550
+        },
+        {
+          "no": "202601-000221",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "05/02",
+          "day": 5,
+          "amount": 5322450
+        },
+        {
+          "no": "202601-000222",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "28/01",
+          "day": 28,
+          "amount": 2542788
+        },
+        {
+          "no": "202601-000223",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "28/01",
+          "day": 28,
+          "amount": 4687086
+        },
+        {
+          "no": "202601-000224",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "29/01",
+          "day": 29,
+          "amount": 55500
+        },
+        {
+          "no": "202601-000225",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT AZIZAH",
+          "date": "29/01",
+          "day": 29,
+          "amount": 1443000
+        },
+        {
+          "no": "202601-000230",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "29/01",
+          "day": 29,
+          "amount": 111000
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "name": "Februari",
+      "total": 240944909,
+      "count": 51,
+      "weeklyTotals": [
+        109579241,
+        21757747,
+        26785299,
+        82822622,
+        0
+      ],
+      "transactions": [
+        {
+          "no": "202602-000259",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "02/02",
+          "day": 2,
+          "amount": 4068150
+        },
+        {
+          "no": "202602-000263",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "02/02",
+          "day": 2,
+          "amount": 1953600
+        },
+        {
+          "no": "202602-000281",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "04/02",
+          "day": 4,
+          "amount": 8708394
+        },
+        {
+          "no": "202602-000388",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "16/02",
+          "day": 16,
+          "amount": 255300
+        },
+        {
+          "no": "202602-000432",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "23/02",
+          "day": 23,
+          "amount": 6434670
+        },
+        {
+          "no": "202602-000441",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "23/02",
+          "day": 23,
+          "amount": 3330000
+        },
+        {
+          "no": "202602-000442",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "23/02",
+          "day": 23,
+          "amount": 55500
+        },
+        {
+          "no": "202602-000443",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "23/02",
+          "day": 23,
+          "amount": 250000
+        },
+        {
+          "no": "202602-000463",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "25/02",
+          "day": 25,
+          "amount": 466200
+        },
+        {
+          "no": "202602-000437",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "23/02",
+          "day": 23,
+          "amount": 749250
+        },
+        {
+          "no": "202602-000438",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "23/02",
+          "day": 23,
+          "amount": 1525695
+        },
+        {
+          "no": "202602-000262",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "02/02",
+          "day": 2,
+          "amount": 5024527
+        },
+        {
+          "no": "202602-000261",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "02/02",
+          "day": 2,
+          "amount": 699300
+        },
+        {
+          "no": "202602-000312",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "06/02",
+          "day": 6,
+          "amount": 2006047
+        },
+        {
+          "no": "202602-000324",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "07/02",
+          "day": 7,
+          "amount": 550000
+        },
+        {
+          "no": "202602-000325",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "07/02",
+          "day": 7,
+          "amount": 5189250
+        },
+        {
+          "no": "202602-000326",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "07/02",
+          "day": 7,
+          "amount": 2453100
+        },
+        {
+          "no": "202602-000390",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "16/02",
+          "day": 16,
+          "amount": 2750580
+        },
+        {
+          "no": "202602-000395",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "18/02",
+          "day": 18,
+          "amount": 1179375
+        },
+        {
+          "no": "202602-000404",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "18/02",
+          "day": 18,
+          "amount": 170496
+        },
+        {
+          "no": "202602-000418",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "20/02",
+          "day": 20,
+          "amount": 274725
+        },
+        {
+          "no": "202602-000435",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "23/02",
+          "day": 23,
+          "amount": 2453100
+        },
+        {
+          "no": "202602-000436",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "23/02",
+          "day": 23,
+          "amount": 1440225
+        },
+        {
+          "no": "202602-000473",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "27/02",
+          "day": 27,
+          "amount": 24531000
+        },
+        {
+          "no": "202602-000474",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "27/02",
+          "day": 27,
+          "amount": 710955
+        },
+        {
+          "no": "202602-000484",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "28/02",
+          "day": 28,
+          "amount": 6981900
+        },
+        {
+          "no": "202602-000359",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "11/02",
+          "day": 11,
+          "amount": 2109915
+        },
+        {
+          "no": "202602-000323",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "07/02",
+          "day": 7,
+          "amount": 470362
+        },
+        {
+          "no": "202602-000271",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "04/02",
+          "day": 4,
+          "amount": 4160835
+        },
+        {
+          "no": "202602-000364",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "12/02",
+          "day": 12,
+          "amount": 2618212
+        },
+        {
+          "no": "202602-000403",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "18/02",
+          "day": 18,
+          "amount": 5432673
+        },
+        {
+          "no": "202602-000485",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "28/02",
+          "day": 28,
+          "amount": 990675
+        },
+        {
+          "no": "202602-000310",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "06/02",
+          "day": 6,
+          "amount": 21699436
+        },
+        {
+          "no": "202602-000337",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "09/02",
+          "day": 9,
+          "amount": 14119200
+        },
+        {
+          "no": "202602-000449",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "24/02",
+          "day": 24,
+          "amount": 4241032
+        },
+        {
+          "no": "202602-000455",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "02/02",
+          "day": 2,
+          "amount": 21056700
+        },
+        {
+          "no": "202602-000457",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "02/02",
+          "day": 2,
+          "amount": 4495500
+        },
+        {
+          "no": "202602-000458",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "25/02",
+          "day": 25,
+          "amount": 1665000
+        },
+        {
+          "no": "202602-000321",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "07/02",
+          "day": 7,
+          "amount": 25134840
+        },
+        {
+          "no": "202602-000409",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "19/02",
+          "day": 19,
+          "amount": 4456650
+        },
+        {
+          "no": "202602-000428",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "23/02",
+          "day": 23,
+          "amount": 6105000
+        },
+        {
+          "no": "202602-000429",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "23/02",
+          "day": 23,
+          "amount": 7548000
+        },
+        {
+          "no": "202602-000475",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "27/02",
+          "day": 27,
+          "amount": 2053500
+        },
+        {
+          "no": "202602-000476",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "27/02",
+          "day": 27,
+          "amount": 7548000
+        },
+        {
+          "no": "202602-000296",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "05/02",
+          "day": 5,
+          "amount": 710400
+        },
+        {
+          "no": "202602-000306",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "06/02",
+          "day": 6,
+          "amount": 1198800
+        },
+        {
+          "no": "202602-000332",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "09/02",
+          "day": 9,
+          "amount": 2057940
+        },
+        {
+          "no": "202602-000377",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "13/02",
+          "day": 13,
+          "amount": 852480
+        },
+        {
+          "no": "202602-000477",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "27/02",
+          "day": 27,
+          "amount": 3176820
+        },
+        {
+          "no": "202602-000419",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "20/02",
+          "day": 20,
+          "amount": 12265500
+        },
+        {
+          "no": "202602-000427",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "23/02",
+          "day": 23,
+          "amount": 566100
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "name": "Maret",
+      "total": 225996385,
+      "count": 50,
+      "weeklyTotals": [
+        44353469,
+        146293972,
+        4378835,
+        24736627,
+        6233482
+      ],
+      "transactions": [
+        {
+          "no": "202603-000497",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "02/03",
+          "day": 2,
+          "amount": 11219707
+        },
+        {
+          "no": "202603-000558",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "09/03",
+          "day": 9,
+          "amount": 10532790
+        },
+        {
+          "no": "202603-000559",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "09/03",
+          "day": 9,
+          "amount": 7215000
+        },
+        {
+          "no": "202603-000569",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "11/03",
+          "day": 11,
+          "amount": 6948600
+        },
+        {
+          "no": "202603-000500",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "03/03",
+          "day": 3,
+          "amount": 1895769
+        },
+        {
+          "no": "202603-000537",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "06/03",
+          "day": 6,
+          "amount": 1690264
+        },
+        {
+          "no": "202603-000513",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "04/03",
+          "day": 4,
+          "amount": 2668717
+        },
+        {
+          "no": "202603-000598",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "14/03",
+          "day": 14,
+          "amount": 4675320
+        },
+        {
+          "no": "202603-000546",
+          "pic": "RIO",
+          "hospital": "RS Umum Daerah Pesawaran",
+          "date": "09/03",
+          "day": 9,
+          "amount": 11905860
+        },
+        {
+          "no": "202603-000496",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "02/03",
+          "day": 2,
+          "amount": 359640
+        },
+        {
+          "no": "202603-000522",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "04/03",
+          "day": 4,
+          "amount": 299700
+        },
+        {
+          "no": "202603-000523",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "04/03",
+          "day": 4,
+          "amount": 1592850
+        },
+        {
+          "no": "202603-000563",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "10/03",
+          "day": 10,
+          "amount": 5189250
+        },
+        {
+          "no": "202603-000593",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "13/03",
+          "day": 13,
+          "amount": 2453100
+        },
+        {
+          "no": "202603-000594",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "13/03",
+          "day": 13,
+          "amount": 2011320
+        },
+        {
+          "no": "202603-000621",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "26/03",
+          "day": 26,
+          "amount": 17855737
+        },
+        {
+          "no": "202603-000622",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "26/03",
+          "day": 26,
+          "amount": 668220
+        },
+        {
+          "no": "202603-000623",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "26/03",
+          "day": 26,
+          "amount": 1226550
+        },
+        {
+          "no": "202603-000624",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "26/03",
+          "day": 26,
+          "amount": 1581750
+        },
+        {
+          "no": "202603-000488",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "02/03",
+          "day": 2,
+          "amount": 9760235
+        },
+        {
+          "no": "202603-000538",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "07/03",
+          "day": 7,
+          "amount": 1534100
+        },
+        {
+          "no": "202603-000595",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "13/03",
+          "day": 13,
+          "amount": 5865320
+        },
+        {
+          "no": "202603-000611",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "17/03",
+          "day": 17,
+          "amount": 3180035
+        },
+        {
+          "no": "202603-000515",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "04/03",
+          "day": 4,
+          "amount": 324675
+        },
+        {
+          "no": "202603-000601",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "14/03",
+          "day": 14,
+          "amount": 4911750
+        },
+        {
+          "no": "202603-000619",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "25/03",
+          "day": 25,
+          "amount": 291375
+        },
+        {
+          "no": "202603-000630",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "30/03",
+          "day": 30,
+          "amount": 308025
+        },
+        {
+          "no": "202603-000644",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "31/03",
+          "day": 31,
+          "amount": 378787
+        },
+        {
+          "no": "202603-000599",
+          "pic": "RIO",
+          "hospital": "RSU  KARTINI",
+          "date": "14/03",
+          "day": 14,
+          "amount": 2193360
+        },
+        {
+          "no": "202603-000514",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "04/03",
+          "day": 4,
+          "amount": 1698300
+        },
+        {
+          "no": "202603-000521",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "04/03",
+          "day": 4,
+          "amount": 5071312
+        },
+        {
+          "no": "202603-000560",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "09/03",
+          "day": 9,
+          "amount": 4333495
+        },
+        {
+          "no": "202603-000635",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "30/03",
+          "day": 30,
+          "amount": 2527470
+        },
+        {
+          "no": "202603-000487",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "02/03",
+          "day": 2,
+          "amount": 2969250
+        },
+        {
+          "no": "202603-000502",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "03/03",
+          "day": 3,
+          "amount": 3268950
+        },
+        {
+          "no": "202603-000578",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "12/03",
+          "day": 12,
+          "amount": 2830500
+        },
+        {
+          "no": "202603-000581",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "12/03",
+          "day": 12,
+          "amount": 2109000
+        },
+        {
+          "no": "202603-000602",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "16/03",
+          "day": 16,
+          "amount": 749250
+        },
+        {
+          "no": "202603-000603",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "16/03",
+          "day": 16,
+          "amount": 449550
+        },
+        {
+          "no": "202603-000545",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "09/03",
+          "day": 9,
+          "amount": 45587700
+        },
+        {
+          "no": "202603-000562",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "10/03",
+          "day": 10,
+          "amount": 2828280
+        },
+        {
+          "no": "202603-000580",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "12/03",
+          "day": 12,
+          "amount": 4123650
+        },
+        {
+          "no": "202603-000640",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "30/03",
+          "day": 30,
+          "amount": 2736150
+        },
+        {
+          "no": "202603-000584",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "12/03",
+          "day": 12,
+          "amount": 852480
+        },
+        {
+          "no": "202603-000618",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "25/03",
+          "day": 25,
+          "amount": 1198800
+        },
+        {
+          "no": "202603-000625",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "26/03",
+          "day": 26,
+          "amount": 1914195
+        },
+        {
+          "no": "202603-000585",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT KHUSUS IBU DAN ANAK ASIH",
+          "date": "13/03",
+          "day": 13,
+          "amount": 3326670
+        },
+        {
+          "no": "202603-000579",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "12/03",
+          "day": 12,
+          "amount": 12515527
+        },
+        {
+          "no": "202603-000634",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "30/03",
+          "day": 30,
+          "amount": 283050
+        },
+        {
+          "no": "202603-000589",
+          "pic": "RIO",
+          "hospital": "UTD Dinkes Mesuji",
+          "date": "13/03",
+          "day": 13,
+          "amount": 3885000
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "name": "April",
+      "total": 378879855,
+      "count": 66,
+      "weeklyTotals": [
+        74356417,
+        87306988,
+        47138994,
+        105143201,
+        64934255
+      ],
+      "transactions": [
+        {
+          "no": "202604-000660",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "02/04",
+          "day": 2,
+          "amount": 10434000
+        },
+        {
+          "no": "202604-000885",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "30/04",
+          "day": 30,
+          "amount": 6549000
+        },
+        {
+          "no": "202604-000646",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "01/04",
+          "day": 1,
+          "amount": 832500
+        },
+        {
+          "no": "202604-000684",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "06/04",
+          "day": 6,
+          "amount": 14635350
+        },
+        {
+          "no": "202604-000721",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "10/04",
+          "day": 10,
+          "amount": 4739505
+        },
+        {
+          "no": "202604-000761",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "16/04",
+          "day": 16,
+          "amount": 9029850
+        },
+        {
+          "no": "202604-000840",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "27/04",
+          "day": 27,
+          "amount": 640470
+        },
+        {
+          "no": "202604-000857",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "28/04",
+          "day": 28,
+          "amount": 3885000
+        },
+        {
+          "no": "202604-000687",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "07/04",
+          "day": 7,
+          "amount": 7302912
+        },
+        {
+          "no": "202604-000708",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "08/04",
+          "day": 8,
+          "amount": 2050170
+        },
+        {
+          "no": "202604-000802",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "22/04",
+          "day": 22,
+          "amount": 654345
+        },
+        {
+          "no": "202604-000707",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "08/04",
+          "day": 8,
+          "amount": 4017034
+        },
+        {
+          "no": "202604-000741",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "13/04",
+          "day": 13,
+          "amount": 3896100
+        },
+        {
+          "no": "202604-000768",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "17/04",
+          "day": 17,
+          "amount": 5914080
+        },
+        {
+          "no": "202604-000820",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "23/04",
+          "day": 23,
+          "amount": 2446590
+        },
+        {
+          "no": "202604-000881",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "30/04",
+          "day": 30,
+          "amount": 2446590
+        },
+        {
+          "no": "202604-000882",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "30/04",
+          "day": 30,
+          "amount": 15322334
+        },
+        {
+          "no": "202604-000647",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "01/04",
+          "day": 1,
+          "amount": 613275
+        },
+        {
+          "no": "202604-000648",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "01/04",
+          "day": 1,
+          "amount": 1440225
+        },
+        {
+          "no": "202604-000649",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "01/04",
+          "day": 1,
+          "amount": 15850800
+        },
+        {
+          "no": "202604-000665",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "02/04",
+          "day": 2,
+          "amount": 1839825
+        },
+        {
+          "no": "202604-000675",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "06/04",
+          "day": 6,
+          "amount": 2453100
+        },
+        {
+          "no": "202604-000676",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "06/04",
+          "day": 6,
+          "amount": 2604060
+        },
+        {
+          "no": "202604-000682",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "06/04",
+          "day": 6,
+          "amount": 104895
+        },
+        {
+          "no": "202604-000704",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "08/04",
+          "day": 8,
+          "amount": 5094900
+        },
+        {
+          "no": "202604-000710",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "09/04",
+          "day": 9,
+          "amount": 2130645
+        },
+        {
+          "no": "202604-000735",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "13/04",
+          "day": 13,
+          "amount": 639360
+        },
+        {
+          "no": "202604-000771",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "18/04",
+          "day": 18,
+          "amount": 104895
+        },
+        {
+          "no": "202604-000808",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "22/04",
+          "day": 22,
+          "amount": 1048950
+        },
+        {
+          "no": "202604-000809",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "22/04",
+          "day": 22,
+          "amount": 12571860
+        },
+        {
+          "no": "202604-000851",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "27/04",
+          "day": 27,
+          "amount": 2453100
+        },
+        {
+          "no": "202604-000852",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "27/04",
+          "day": 27,
+          "amount": 239760
+        },
+        {
+          "no": "202604-000866",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "28/04",
+          "day": 28,
+          "amount": 35183448
+        },
+        {
+          "no": "202604-000652",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "01/04",
+          "day": 1,
+          "amount": 602800
+        },
+        {
+          "no": "202604-000671",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "06/04",
+          "day": 6,
+          "amount": 8057490
+        },
+        {
+          "no": "202604-000756",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "16/04",
+          "day": 16,
+          "amount": 797050
+        },
+        {
+          "no": "202604-000754",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "15/04",
+          "day": 15,
+          "amount": 378787
+        },
+        {
+          "no": "202604-000837",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "25/04",
+          "day": 25,
+          "amount": 324675
+        },
+        {
+          "no": "202604-000651",
+          "pic": "RIO",
+          "hospital": "RSIA RESTU BUNDA",
+          "date": "01/04",
+          "day": 1,
+          "amount": 593850
+        },
+        {
+          "no": "202604-000666",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "04/04",
+          "day": 4,
+          "amount": 4085355
+        },
+        {
+          "no": "202604-000705",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "30/03",
+          "day": 30,
+          "amount": 5800860
+        },
+        {
+          "no": "202604-000726",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "10/04",
+          "day": 10,
+          "amount": 4311795
+        },
+        {
+          "no": "202604-000755",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "15/04",
+          "day": 15,
+          "amount": 3561712
+        },
+        {
+          "no": "202604-000818",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "23/04",
+          "day": 23,
+          "amount": 6033682
+        },
+        {
+          "no": "202604-000822",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "24/04",
+          "day": 24,
+          "amount": 8291700
+        },
+        {
+          "no": "202604-000883",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "30/04",
+          "day": 30,
+          "amount": 4500495
+        },
+        {
+          "no": "202604-000884",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "30/04",
+          "day": 30,
+          "amount": 259462
+        },
+        {
+          "no": "202604-000858",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "13/03",
+          "day": 13,
+          "amount": 28139633
+        },
+        {
+          "no": "202604-000859",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "13/03",
+          "day": 13,
+          "amount": 517260
+        },
+        {
+          "no": "202604-000860",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "13/03",
+          "day": 13,
+          "amount": 1800031
+        },
+        {
+          "no": "202604-000861",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "10/04",
+          "day": 10,
+          "amount": 24785190
+        },
+        {
+          "no": "202604-000862",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "11/04",
+          "day": 11,
+          "amount": 1092240
+        },
+        {
+          "no": "202604-000863",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "25/04",
+          "day": 25,
+          "amount": 719280
+        },
+        {
+          "no": "202604-000864",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "28/04",
+          "day": 28,
+          "amount": 566100
+        },
+        {
+          "no": "202604-000821",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "23/04",
+          "day": 23,
+          "amount": 29658001
+        },
+        {
+          "no": "202604-000871",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "29/04",
+          "day": 29,
+          "amount": 16958624
+        },
+        {
+          "no": "202604-000732",
+          "pic": "RIO",
+          "hospital": "RSUD MENGGALA KAB.TULANG BAWANG",
+          "date": "10/04",
+          "day": 10,
+          "amount": 881895
+        },
+        {
+          "no": "202604-000681",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "06/04",
+          "day": 6,
+          "amount": 2053500
+        },
+        {
+          "no": "202604-000794",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "21/04",
+          "day": 21,
+          "amount": 27352620
+        },
+        {
+          "no": "202604-000659",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "02/04",
+          "day": 2,
+          "amount": 852480
+        },
+        {
+          "no": "202604-000712",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "09/04",
+          "day": 9,
+          "amount": 426240
+        },
+        {
+          "no": "202604-000727",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "10/04",
+          "day": 10,
+          "amount": 426240
+        },
+        {
+          "no": "202604-000814",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "23/04",
+          "day": 23,
+          "amount": 426240
+        },
+        {
+          "no": "202604-000889",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "30/04",
+          "day": 30,
+          "amount": 11543445
+        },
+        {
+          "no": "202604-000873",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT KHUSUS IBU DAN ANAK ASIH",
+          "date": "29/04",
+          "day": 29,
+          "amount": 1553445
+        },
+        {
+          "no": "202604-000706",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "08/04",
+          "day": 8,
+          "amount": 2358750
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "name": "Mei",
+      "total": 363246967,
+      "count": 63,
+      "weeklyTotals": [
+        85551667,
+        68155831,
+        91524518,
+        55427879,
+        62587072
+      ],
+      "transactions": [
+        {
+          "no": "202605-001041",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "19/05",
+          "day": 19,
+          "amount": 3885000
+        },
+        {
+          "no": "202605-001083",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "23/05",
+          "day": 23,
+          "amount": 6549000
+        },
+        {
+          "no": "202605-000914",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "04/05",
+          "day": 4,
+          "amount": 9092010
+        },
+        {
+          "no": "202605-000915",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "04/05",
+          "day": 4,
+          "amount": 914640
+        },
+        {
+          "no": "202605-000999",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "13/05",
+          "day": 13,
+          "amount": 13547550
+        },
+        {
+          "no": "202605-001088",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "25/05",
+          "day": 25,
+          "amount": 7992000
+        },
+        {
+          "no": "202605-001098",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "25/05",
+          "day": 25,
+          "amount": 3561187
+        },
+        {
+          "no": "202605-001123",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "29/05",
+          "day": 29,
+          "amount": 1431900
+        },
+        {
+          "no": "202605-000927",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "06/05",
+          "day": 6,
+          "amount": 1673325
+        },
+        {
+          "no": "202605-000998",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "13/05",
+          "day": 13,
+          "amount": 1942389
+        },
+        {
+          "no": "202605-001018",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "15/05",
+          "day": 15,
+          "amount": 13521466
+        },
+        {
+          "no": "202605-001120",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "29/05",
+          "day": 29,
+          "amount": 5554440
+        },
+        {
+          "no": "202605-001108",
+          "pic": "RIO",
+          "hospital": "RS Umum Daerah Pesawaran",
+          "date": "26/05",
+          "day": 26,
+          "amount": 2442000
+        },
+        {
+          "no": "202605-000904",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "04/05",
+          "day": 4,
+          "amount": 239760
+        },
+        {
+          "no": "202605-000972",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "11/05",
+          "day": 11,
+          "amount": 1179375
+        },
+        {
+          "no": "202605-001000",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "13/05",
+          "day": 13,
+          "amount": 1243200
+        },
+        {
+          "no": "202605-001001",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "13/05",
+          "day": 13,
+          "amount": 85248
+        },
+        {
+          "no": "202605-001025",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "18/05",
+          "day": 18,
+          "amount": 2453100
+        },
+        {
+          "no": "202605-001026",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "18/05",
+          "day": 18,
+          "amount": 1756575
+        },
+        {
+          "no": "202605-001095",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "25/05",
+          "day": 25,
+          "amount": 1670550
+        },
+        {
+          "no": "202605-001117",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "29/05",
+          "day": 29,
+          "amount": 26606700
+        },
+        {
+          "no": "202605-001118",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "29/05",
+          "day": 29,
+          "amount": 2453100
+        },
+        {
+          "no": "202605-001119",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "29/05",
+          "day": 29,
+          "amount": 999832
+        },
+        {
+          "no": "202605-001142",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "30/05",
+          "day": 30,
+          "amount": 499500
+        },
+        {
+          "no": "202605-000911",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "05/05",
+          "day": 5,
+          "amount": 5391630
+        },
+        {
+          "no": "202605-000928",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "06/05",
+          "day": 6,
+          "amount": 778387
+        },
+        {
+          "no": "202605-001035",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "19/05",
+          "day": 19,
+          "amount": 216450
+        },
+        {
+          "no": "202605-001077",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "22/05",
+          "day": 22,
+          "amount": 499500
+        },
+        {
+          "no": "202605-000924",
+          "pic": "RIO",
+          "hospital": "RSU  KARTINI",
+          "date": "06/05",
+          "day": 6,
+          "amount": 2297700
+        },
+        {
+          "no": "202605-000944",
+          "pic": "RIO",
+          "hospital": "RSU  KARTINI",
+          "date": "08/05",
+          "day": 8,
+          "amount": 1628370
+        },
+        {
+          "no": "202605-001056",
+          "pic": "RIO",
+          "hospital": "RSU  KARTINI",
+          "date": "21/05",
+          "day": 21,
+          "amount": 1802640
+        },
+        {
+          "no": "202605-001087",
+          "pic": "RIO",
+          "hospital": "RSU  KARTINI",
+          "date": "25/05",
+          "day": 25,
+          "amount": 2972025
+        },
+        {
+          "no": "202605-000925",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "06/05",
+          "day": 6,
+          "amount": 3945717
+        },
+        {
+          "no": "202605-000961",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "11/05",
+          "day": 11,
+          "amount": 3891937
+        },
+        {
+          "no": "202605-001009",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "15/05",
+          "day": 15,
+          "amount": 3141855
+        },
+        {
+          "no": "202605-001055",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "21/05",
+          "day": 21,
+          "amount": 4292925
+        },
+        {
+          "no": "202605-001105",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "26/05",
+          "day": 26,
+          "amount": 8866125
+        },
+        {
+          "no": "202605-000966",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "11/05",
+          "day": 11,
+          "amount": 722277
+        },
+        {
+          "no": "202605-000967",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "11/05",
+          "day": 11,
+          "amount": 35931255
+        },
+        {
+          "no": "202605-000968",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "08/05",
+          "day": 8,
+          "amount": 2014650
+        },
+        {
+          "no": "202605-001032",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "19/05",
+          "day": 19,
+          "amount": 1692750
+        },
+        {
+          "no": "202605-001033",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "19/05",
+          "day": 19,
+          "amount": 326895
+        },
+        {
+          "no": "202605-001034",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "19/05",
+          "day": 19,
+          "amount": 536740
+        },
+        {
+          "no": "202605-001067",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "21/05",
+          "day": 21,
+          "amount": 429570
+        },
+        {
+          "no": "202605-001073",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "22/05",
+          "day": 22,
+          "amount": 1038682
+        },
+        {
+          "no": "202605-001079",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "22/05",
+          "day": 22,
+          "amount": 749250
+        },
+        {
+          "no": "202605-000912",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "05/05",
+          "day": 5,
+          "amount": 46979973
+        },
+        {
+          "no": "202605-001040",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "19/05",
+          "day": 19,
+          "amount": 4983900
+        },
+        {
+          "no": "202605-001037",
+          "pic": "RIO",
+          "hospital": "RSUD MENGGALA KAB.TULANG BAWANG",
+          "date": "19/05",
+          "day": 19,
+          "amount": 2979240
+        },
+        {
+          "no": "202605-000929",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "06/05",
+          "day": 6,
+          "amount": 8291700
+        },
+        {
+          "no": "202605-001043",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "19/05",
+          "day": 19,
+          "amount": 7914300
+        },
+        {
+          "no": "202605-001107",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "26/05",
+          "day": 26,
+          "amount": 18235080
+        },
+        {
+          "no": "202605-001122",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "29/05",
+          "day": 29,
+          "amount": 24642000
+        },
+        {
+          "no": "202605-000895",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "02/05",
+          "day": 2,
+          "amount": 1756575
+        },
+        {
+          "no": "202605-000935",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "07/05",
+          "day": 7,
+          "amount": 1198800
+        },
+        {
+          "no": "202605-000965",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "11/05",
+          "day": 11,
+          "amount": 852480
+        },
+        {
+          "no": "202605-001003",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "13/05",
+          "day": 13,
+          "amount": 399600
+        },
+        {
+          "no": "202605-001090",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "25/05",
+          "day": 25,
+          "amount": 852480
+        },
+        {
+          "no": "202605-001131",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "29/05",
+          "day": 29,
+          "amount": 399600
+        },
+        {
+          "no": "202605-001010",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "15/05",
+          "day": 15,
+          "amount": 17766105
+        },
+        {
+          "no": "202605-000916",
+          "pic": "RIO",
+          "hospital": "UTD Dinkes Mesuji",
+          "date": "05/05",
+          "day": 5,
+          "amount": 2991450
+        },
+        {
+          "no": "202605-000917",
+          "pic": "RIO",
+          "hospital": "UTD Dinkes Mesuji",
+          "date": "14/04",
+          "day": 14,
+          "amount": 4717500
+        },
+        {
+          "no": "202605-001071",
+          "pic": "RIO",
+          "hospital": "UTD Dinkes Mesuji",
+          "date": "21/05",
+          "day": 21,
+          "amount": 23825007
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "name": "Juni",
+      "total": 524695897,
+      "count": 61,
+      "weeklyTotals": [
+        225543166,
+        101687823,
+        27556526,
+        160488645,
+        9419737
+      ],
+      "transactions": [
+        {
+          "no": "202606-001346",
+          "pic": "RIO",
+          "hospital": "Novi, Ny(RSUD.A.M)",
+          "date": "23/06",
+          "day": 23,
+          "amount": 150000
+        },
+        {
+          "no": "202606-001347",
+          "pic": "RIO",
+          "hospital": "Novi, Ny(RSUD.A.M)",
+          "date": "22/06",
+          "day": 22,
+          "amount": 150000
+        },
+        {
+          "no": "202606-001259",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "12/06",
+          "day": 12,
+          "amount": 6993000
+        },
+        {
+          "no": "202606-001310",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "18/06",
+          "day": 18,
+          "amount": 3052500
+        },
+        {
+          "no": "202606-001160",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "03/06",
+          "day": 3,
+          "amount": 13364400
+        },
+        {
+          "no": "202606-001242",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "11/06",
+          "day": 11,
+          "amount": 5366850
+        },
+        {
+          "no": "202606-001290",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "17/06",
+          "day": 17,
+          "amount": 2749470
+        },
+        {
+          "no": "202606-001339",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "22/06",
+          "day": 22,
+          "amount": 3330000
+        },
+        {
+          "no": "202606-001340",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "22/06",
+          "day": 22,
+          "amount": 16055234
+        },
+        {
+          "no": "202606-001352",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "23/06",
+          "day": 23,
+          "amount": 5483400
+        },
+        {
+          "no": "202606-001215",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "08/06",
+          "day": 8,
+          "amount": 4006436
+        },
+        {
+          "no": "202606-001292",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "17/06",
+          "day": 17,
+          "amount": 6571200
+        },
+        {
+          "no": "202606-001343",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "23/06",
+          "day": 23,
+          "amount": 999000
+        },
+        {
+          "no": "202606-001344",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "23/06",
+          "day": 23,
+          "amount": 179820
+        },
+        {
+          "no": "202606-001315",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "19/06",
+          "day": 19,
+          "amount": 4210729
+        },
+        {
+          "no": "202606-001148",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "02/06",
+          "day": 2,
+          "amount": 2453100
+        },
+        {
+          "no": "202606-001149",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "02/06",
+          "day": 2,
+          "amount": 2499831
+        },
+        {
+          "no": "202606-001202",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "08/06",
+          "day": 8,
+          "amount": 236985
+        },
+        {
+          "no": "202606-001224",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "09/06",
+          "day": 9,
+          "amount": 5189250
+        },
+        {
+          "no": "202606-001257",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "12/06",
+          "day": 12,
+          "amount": 14755230
+        },
+        {
+          "no": "202606-001293",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "17/06",
+          "day": 17,
+          "amount": 3482902
+        },
+        {
+          "no": "202606-001294",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "17/06",
+          "day": 17,
+          "amount": 2453100
+        },
+        {
+          "no": "202606-001311",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "18/06",
+          "day": 18,
+          "amount": 699300
+        },
+        {
+          "no": "202606-001336",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "22/06",
+          "day": 22,
+          "amount": 19153050
+        },
+        {
+          "no": "202606-001353",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "23/06",
+          "day": 23,
+          "amount": 316350
+        },
+        {
+          "no": "202606-001354",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "23/06",
+          "day": 23,
+          "amount": 274725
+        },
+        {
+          "no": "202606-001355",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "23/06",
+          "day": 23,
+          "amount": 2453100
+        },
+        {
+          "no": "202606-001356",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "23/06",
+          "day": 23,
+          "amount": 435120
+        },
+        {
+          "no": "202606-001407",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "29/06",
+          "day": 29,
+          "amount": 0
+        },
+        {
+          "no": "202606-001411",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "29/06",
+          "day": 29,
+          "amount": 1498500
+        },
+        {
+          "no": "202606-001196",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "05/06",
+          "day": 5,
+          "amount": 541125
+        },
+        {
+          "no": "202606-001302",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "18/06",
+          "day": 18,
+          "amount": 124875
+        },
+        {
+          "no": "202606-001303",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "18/06",
+          "day": 18,
+          "amount": 1498500
+        },
+        {
+          "no": "202606-001255",
+          "pic": "RIO",
+          "hospital": "RSU  KARTINI",
+          "date": "12/06",
+          "day": 12,
+          "amount": 849150
+        },
+        {
+          "no": "202606-001159",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "03/06",
+          "day": 3,
+          "amount": 7168241
+        },
+        {
+          "no": "202606-001226",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "09/06",
+          "day": 9,
+          "amount": 5630808
+        },
+        {
+          "no": "202606-001260",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "12/06",
+          "day": 12,
+          "amount": 3256962
+        },
+        {
+          "no": "202606-001332",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "22/06",
+          "day": 22,
+          "amount": 4840155
+        },
+        {
+          "no": "202606-001403",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "29/06",
+          "day": 29,
+          "amount": 7921237
+        },
+        {
+          "no": "202606-001179",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "04/06",
+          "day": 4,
+          "amount": 28847235
+        },
+        {
+          "no": "202606-001232",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "10/06",
+          "day": 10,
+          "amount": 5544450
+        },
+        {
+          "no": "202606-001245",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "11/06",
+          "day": 11,
+          "amount": 13728757
+        },
+        {
+          "no": "202606-001146",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "02/06",
+          "day": 2,
+          "amount": 277500
+        },
+        {
+          "no": "202606-001147",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "02/06",
+          "day": 2,
+          "amount": 832500
+        },
+        {
+          "no": "202606-001150",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "02/06",
+          "day": 2,
+          "amount": 23458407
+        },
+        {
+          "no": "202606-001363",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "17/06",
+          "day": 17,
+          "amount": 2430900
+        },
+        {
+          "no": "202606-001364",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "24/06",
+          "day": 24,
+          "amount": 23591851
+        },
+        {
+          "no": "202606-001249",
+          "pic": "RIO",
+          "hospital": "RSUD MENGGALA KAB.TULANG BAWANG",
+          "date": "11/06",
+          "day": 11,
+          "amount": 549450
+        },
+        {
+          "no": "202606-001389",
+          "pic": "RIO",
+          "hospital": "RSUD MENGGALA KAB.TULANG BAWANG",
+          "date": "26/06",
+          "day": 26,
+          "amount": 2641800
+        },
+        {
+          "no": "202606-001327",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "22/06",
+          "day": 22,
+          "amount": 41070000
+        },
+        {
+          "no": "202606-001328",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "22/06",
+          "day": 22,
+          "amount": 11322000
+        },
+        {
+          "no": "202606-001362",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "24/06",
+          "day": 24,
+          "amount": 26418000
+        },
+        {
+          "no": "202606-001247",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "11/06",
+          "day": 11,
+          "amount": 5482845
+        },
+        {
+          "no": "202606-001334",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "22/06",
+          "day": 22,
+          "amount": 1625040
+        },
+        {
+          "no": "202606-001381",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "25/06",
+          "day": 25,
+          "amount": 0
+        },
+        {
+          "no": "202606-001144",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT AZIZAH",
+          "date": "02/06",
+          "day": 2,
+          "amount": 130000000
+        },
+        {
+          "no": "202606-001171",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "04/06",
+          "day": 4,
+          "amount": 16100827
+        },
+        {
+          "no": "202606-001204",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "08/06",
+          "day": 8,
+          "amount": 5094900
+        },
+        {
+          "no": "202606-001269",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "15/06",
+          "day": 15,
+          "amount": 283050
+        },
+        {
+          "no": "202606-001210",
+          "pic": "RIO",
+          "hospital": "UTD Dinkes Mesuji",
+          "date": "08/06",
+          "day": 8,
+          "amount": 22644000
+        },
+        {
+          "no": "202606-001216",
+          "pic": "RIO",
+          "hospital": "UTD Dinkes Mesuji",
+          "date": "08/06",
+          "day": 8,
+          "amount": 2358750
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "name": "Juli",
+      "total": 592873428,
+      "count": 66,
+      "weeklyTotals": [
+        420555398,
+        79610332,
+        56824285,
+        34014839,
+        1868574
+      ],
+      "transactions": [
+        {
+          "no": "202607-001557",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "14/07",
+          "day": 14,
+          "amount": 10434000
+        },
+        {
+          "no": "202607-001585",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "17/07",
+          "day": 17,
+          "amount": 10434000
+        },
+        {
+          "no": "202607-001442",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "02/07",
+          "day": 2,
+          "amount": 4856250
+        },
+        {
+          "no": "202607-001452",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "03/07",
+          "day": 3,
+          "amount": 8143293
+        },
+        {
+          "no": "202607-001513",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "08/07",
+          "day": 8,
+          "amount": 5089350
+        },
+        {
+          "no": "202607-001572",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "15/07",
+          "day": 15,
+          "amount": 5184810
+        },
+        {
+          "no": "202607-001634",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "24/07",
+          "day": 24,
+          "amount": 13131300
+        },
+        {
+          "no": "202607-001506",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "08/07",
+          "day": 8,
+          "amount": 228382
+        },
+        {
+          "no": "202607-001533",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "10/07",
+          "day": 10,
+          "amount": 469530
+        },
+        {
+          "no": "202607-001595",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "20/07",
+          "day": 20,
+          "amount": 1049838
+        },
+        {
+          "no": "202607-001540",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "10/07",
+          "day": 10,
+          "amount": 6478071
+        },
+        {
+          "no": "202607-001632",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "24/07",
+          "day": 24,
+          "amount": 7188915
+        },
+        {
+          "no": "202607-001567",
+          "pic": "RIO",
+          "hospital": "RS Umum Daerah Pesawaran",
+          "date": "15/06",
+          "day": 15,
+          "amount": 1444110
+        },
+        {
+          "no": "202607-001568",
+          "pic": "RIO",
+          "hospital": "RS Umum Daerah Pesawaran",
+          "date": "07/07",
+          "day": 7,
+          "amount": 8745690
+        },
+        {
+          "no": "202607-001429",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "01/07",
+          "day": 1,
+          "amount": 5733150
+        },
+        {
+          "no": "202607-001482",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "06/07",
+          "day": 6,
+          "amount": 2061825
+        },
+        {
+          "no": "202607-001536",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "10/07",
+          "day": 10,
+          "amount": 35098200
+        },
+        {
+          "no": "202607-001546",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "13/07",
+          "day": 13,
+          "amount": 2453100
+        },
+        {
+          "no": "202607-001548",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "13/07",
+          "day": 13,
+          "amount": 249750
+        },
+        {
+          "no": "202607-001559",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "14/07",
+          "day": 14,
+          "amount": 749250
+        },
+        {
+          "no": "202607-001577",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "16/07",
+          "day": 16,
+          "amount": 5857470
+        },
+        {
+          "no": "202607-001609",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "21/07",
+          "day": 21,
+          "amount": 357975
+        },
+        {
+          "no": "202607-001630",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "23/07",
+          "day": 23,
+          "amount": 699300
+        },
+        {
+          "no": "202607-001659",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "27/07",
+          "day": 27,
+          "amount": 2453100
+        },
+        {
+          "no": "202607-001660",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "27/07",
+          "day": 27,
+          "amount": 857475
+        },
+        {
+          "no": "202607-001549",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "13/07",
+          "day": 13,
+          "amount": 270562
+        },
+        {
+          "no": "202607-001624",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "23/07",
+          "day": 23,
+          "amount": 324675
+        },
+        {
+          "no": "202607-001640",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "24/07",
+          "day": 24,
+          "amount": 444000
+        },
+        {
+          "no": "202607-001676",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "30/07",
+          "day": 30,
+          "amount": 374625
+        },
+        {
+          "no": "202607-001480",
+          "pic": "RIO",
+          "hospital": "RSIA RESTU BUNDA",
+          "date": "06/07",
+          "day": 6,
+          "amount": 244200
+        },
+        {
+          "no": "202607-001507",
+          "pic": "RIO",
+          "hospital": "RSIA RESTU BUNDA",
+          "date": "08/07",
+          "day": 8,
+          "amount": 210900
+        },
+        {
+          "no": "202607-001625",
+          "pic": "RIO",
+          "hospital": "RSU  KARTINI",
+          "date": "23/07",
+          "day": 23,
+          "amount": 357420
+        },
+        {
+          "no": "202607-001472",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "06/07",
+          "day": 6,
+          "amount": 5854417
+        },
+        {
+          "no": "202607-001532",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "10/07",
+          "day": 10,
+          "amount": 4788262
+        },
+        {
+          "no": "202607-001576",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "16/07",
+          "day": 16,
+          "amount": 4429732
+        },
+        {
+          "no": "202607-001626",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "23/07",
+          "day": 23,
+          "amount": 6354472
+        },
+        {
+          "no": "202607-001431",
+          "pic": "RIO",
+          "hospital": "RSU MUHAMMADIYAH METRO",
+          "date": "02/07",
+          "day": 2,
+          "amount": 1249998
+        },
+        {
+          "no": "202607-001483",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "06/07",
+          "day": 6,
+          "amount": 92344758
+        },
+        {
+          "no": "202607-001484",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "06/07",
+          "day": 6,
+          "amount": 27104535
+        },
+        {
+          "no": "202607-001485",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "06/07",
+          "day": 6,
+          "amount": 21134400
+        },
+        {
+          "no": "202607-001486",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "06/07",
+          "day": 6,
+          "amount": 879120
+        },
+        {
+          "no": "202607-001487",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "06/07",
+          "day": 6,
+          "amount": 4815901
+        },
+        {
+          "no": "202607-001491",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "07/07",
+          "day": 7,
+          "amount": 2597400
+        },
+        {
+          "no": "202607-001544",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "13/07",
+          "day": 13,
+          "amount": 1834830
+        },
+        {
+          "no": "202607-001545",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "13/07",
+          "day": 13,
+          "amount": 849150
+        },
+        {
+          "no": "202607-001547",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "13/07",
+          "day": 13,
+          "amount": 8991000
+        },
+        {
+          "no": "202607-001587",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "06/07",
+          "day": 6,
+          "amount": 85725112
+        },
+        {
+          "no": "202607-001588",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "06/07",
+          "day": 6,
+          "amount": 40842350
+        },
+        {
+          "no": "202607-001648",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "27/07",
+          "day": 27,
+          "amount": 1165500
+        },
+        {
+          "no": "202607-001650",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "27/07",
+          "day": 27,
+          "amount": 1038682
+        },
+        {
+          "no": "202607-001450",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "03/07",
+          "day": 3,
+          "amount": 40967325
+        },
+        {
+          "no": "202607-001451",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "03/07",
+          "day": 3,
+          "amount": 360750
+        },
+        {
+          "no": "202607-001592",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "20/07",
+          "day": 20,
+          "amount": 2031300
+        },
+        {
+          "no": "202607-001593",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "03/07",
+          "day": 3,
+          "amount": 1665000
+        },
+        {
+          "no": "202607-001612",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "21/07",
+          "day": 21,
+          "amount": 3063600
+        },
+        {
+          "no": "202607-001688",
+          "pic": "RIO",
+          "hospital": "RSUD MENGGALA KAB.TULANG BAWANG",
+          "date": "31/07",
+          "day": 31,
+          "amount": 1493949
+        },
+        {
+          "no": "202607-001583",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "17/07",
+          "day": 17,
+          "amount": 3663000
+        },
+        {
+          "no": "202607-001594",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "20/07",
+          "day": 20,
+          "amount": 399600
+        },
+        {
+          "no": "202607-001453",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT KHUSUS IBU DAN ANAK ASIH",
+          "date": "03/07",
+          "day": 3,
+          "amount": 3526470
+        },
+        {
+          "no": "202607-001471",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT KHUSUS IBU DAN ANAK ASIH",
+          "date": "06/07",
+          "day": 6,
+          "amount": 794205
+        },
+        {
+          "no": "202607-001473",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "06/07",
+          "day": 6,
+          "amount": 25299952
+        },
+        {
+          "no": "202607-001465",
+          "pic": "RIO",
+          "hospital": "UTD Dinkes Mesuji",
+          "date": "04/07",
+          "day": 4,
+          "amount": 5394600
+        },
+        {
+          "no": "202607-001466",
+          "pic": "RIO",
+          "hospital": "UTD Dinkes Mesuji",
+          "date": "04/07",
+          "day": 4,
+          "amount": 29270700
+        },
+        {
+          "no": "202607-001590",
+          "pic": "RIO",
+          "hospital": "UTD Dinkes Mesuji",
+          "date": "20/07",
+          "day": 20,
+          "amount": 18908850
+        },
+        {
+          "no": "202607-001447",
+          "pic": "RIO",
+          "hospital": "UTD PMI BANDAR LAMPUNG",
+          "date": "02/07",
+          "day": 2,
+          "amount": 943997
+        },
+        {
+          "no": "202607-001517",
+          "pic": "RIO",
+          "hospital": "UTD PMI BANDAR LAMPUNG",
+          "date": "09/07",
+          "day": 9,
+          "amount": 1415995
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "name": "Agustus",
+      "total": 561915210,
+      "count": 79,
+      "weeklyTotals": [
+        238792046,
+        72446813,
+        64784039,
+        47947182,
+        137945130
+      ],
+      "transactions": [
+        {
+          "no": "202608-001701",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "03/08",
+          "day": 3,
+          "amount": 8806740
+        },
+        {
+          "no": "202608-001717",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "04/08",
+          "day": 4,
+          "amount": 4084800
+        },
+        {
+          "no": "202608-001835",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "14/08",
+          "day": 14,
+          "amount": 9590400
+        },
+        {
+          "no": "202608-001846",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "18/08",
+          "day": 18,
+          "amount": 3330000
+        },
+        {
+          "no": "202608-001856",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "19/08",
+          "day": 19,
+          "amount": 4141410
+        },
+        {
+          "no": "202608-001892",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "24/08",
+          "day": 24,
+          "amount": 8664660
+        },
+        {
+          "no": "202608-001934",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "31/08",
+          "day": 31,
+          "amount": 9640350
+        },
+        {
+          "no": "202608-001848",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "19/08",
+          "day": 19,
+          "amount": 246420
+        },
+        {
+          "no": "202608-001912",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "27/08",
+          "day": 27,
+          "amount": 3071370
+        },
+        {
+          "no": "202608-001898",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "24/08",
+          "day": 24,
+          "amount": 6869679
+        },
+        {
+          "no": "202608-001711",
+          "pic": "RIO",
+          "hospital": "RS Umum Daerah Pesawaran",
+          "date": "31/07",
+          "day": 31,
+          "amount": 8677980
+        },
+        {
+          "no": "202608-001828",
+          "pic": "RIO",
+          "hospital": "RS Umum Daerah Pesawaran",
+          "date": "29/07",
+          "day": 29,
+          "amount": 110009325
+        },
+        {
+          "no": "202608-001878",
+          "pic": "RIO",
+          "hospital": "RS Umum Daerah Pesawaran",
+          "date": "20/08",
+          "day": 20,
+          "amount": 7392600
+        },
+        {
+          "no": "202608-001706",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "03/08",
+          "day": 3,
+          "amount": 2453100
+        },
+        {
+          "no": "202608-001707",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "03/08",
+          "day": 3,
+          "amount": 1948050
+        },
+        {
+          "no": "202608-001708",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "03/08",
+          "day": 3,
+          "amount": 1179375
+        },
+        {
+          "no": "202608-001710",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "03/08",
+          "day": 3,
+          "amount": 212287
+        },
+        {
+          "no": "202608-001727",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "05/08",
+          "day": 5,
+          "amount": 35098200
+        },
+        {
+          "no": "202608-001749",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "07/08",
+          "day": 7,
+          "amount": 1348095
+        },
+        {
+          "no": "202608-001778",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "10/08",
+          "day": 10,
+          "amount": 1839825
+        },
+        {
+          "no": "202608-001800",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "11/08",
+          "day": 11,
+          "amount": 79920
+        },
+        {
+          "no": "202608-001813",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "13/08",
+          "day": 13,
+          "amount": 2453100
+        },
+        {
+          "no": "202608-001814",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "13/08",
+          "day": 13,
+          "amount": 613275
+        },
+        {
+          "no": "202608-001843",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "18/08",
+          "day": 18,
+          "amount": 274725
+        },
+        {
+          "no": "202608-001850",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "19/08",
+          "day": 19,
+          "amount": 5189250
+        },
+        {
+          "no": "202608-001851",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "19/08",
+          "day": 19,
+          "amount": 699300
+        },
+        {
+          "no": "202608-001852",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "19/08",
+          "day": 19,
+          "amount": 888000
+        },
+        {
+          "no": "202608-001853",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "19/08",
+          "day": 19,
+          "amount": 279720
+        },
+        {
+          "no": "202608-001854",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "19/08",
+          "day": 19,
+          "amount": 2453100
+        },
+        {
+          "no": "202608-001855",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "19/08",
+          "day": 19,
+          "amount": 499500
+        },
+        {
+          "no": "202608-001867",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "20/08",
+          "day": 20,
+          "amount": 1179375
+        },
+        {
+          "no": "202608-001893",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "24/08",
+          "day": 24,
+          "amount": 4601793
+        },
+        {
+          "no": "202608-001926",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "31/08",
+          "day": 31,
+          "amount": 607725
+        },
+        {
+          "no": "202608-001906",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "26/08",
+          "day": 26,
+          "amount": 1698300
+        },
+        {
+          "no": "202608-001719",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "04/08",
+          "day": 4,
+          "amount": 4911750
+        },
+        {
+          "no": "202608-001720",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "04/08",
+          "day": 4,
+          "amount": 159840
+        },
+        {
+          "no": "202608-001752",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "07/08",
+          "day": 7,
+          "amount": 532800
+        },
+        {
+          "no": "202608-001865",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "19/08",
+          "day": 19,
+          "amount": 145410
+        },
+        {
+          "no": "202608-001866",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "19/08",
+          "day": 19,
+          "amount": 270562
+        },
+        {
+          "no": "202608-001882",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "21/08",
+          "day": 21,
+          "amount": 291375
+        },
+        {
+          "no": "202608-001889",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "24/08",
+          "day": 24,
+          "amount": 2783880
+        },
+        {
+          "no": "202608-001691",
+          "pic": "RIO",
+          "hospital": "RSU  KARTINI",
+          "date": "01/08",
+          "day": 1,
+          "amount": 3636360
+        },
+        {
+          "no": "202608-001692",
+          "pic": "RIO",
+          "hospital": "RSU  KARTINI",
+          "date": "01/08",
+          "day": 1,
+          "amount": 2256630
+        },
+        {
+          "no": "202608-001881",
+          "pic": "RIO",
+          "hospital": "RSU  KARTINI",
+          "date": "20/08",
+          "day": 20,
+          "amount": 4815180
+        },
+        {
+          "no": "202608-001689",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "01/08",
+          "day": 1,
+          "amount": 3349425
+        },
+        {
+          "no": "202608-001788",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "11/08",
+          "day": 11,
+          "amount": 8118817
+        },
+        {
+          "no": "202608-001827",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "14/08",
+          "day": 14,
+          "amount": 4573755
+        },
+        {
+          "no": "202608-001845",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "18/08",
+          "day": 18,
+          "amount": 1698300
+        },
+        {
+          "no": "202608-001877",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "21/08",
+          "day": 21,
+          "amount": 4363687
+        },
+        {
+          "no": "202608-001879",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "20/08",
+          "day": 20,
+          "amount": 2405925
+        },
+        {
+          "no": "202608-001921",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "29/08",
+          "day": 29,
+          "amount": 5632695
+        },
+        {
+          "no": "202608-001883",
+          "pic": "RIO",
+          "hospital": "RSU BELLEZA",
+          "date": "21/08",
+          "day": 21,
+          "amount": 0
+        },
+        {
+          "no": "202608-001758",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "08/08",
+          "day": 8,
+          "amount": 4633695
+        },
+        {
+          "no": "202608-001759",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "08/08",
+          "day": 8,
+          "amount": 3026415
+        },
+        {
+          "no": "202608-001764",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "10/08",
+          "day": 10,
+          "amount": 1800031
+        },
+        {
+          "no": "202608-001765",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "10/08",
+          "day": 10,
+          "amount": 780330
+        },
+        {
+          "no": "202608-001766",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "10/08",
+          "day": 10,
+          "amount": 917415
+        },
+        {
+          "no": "202608-001767",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "10/08",
+          "day": 10,
+          "amount": 31045035
+        },
+        {
+          "no": "202608-001861",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "19/08",
+          "day": 19,
+          "amount": 1010100
+        },
+        {
+          "no": "202608-001862",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "19/08",
+          "day": 19,
+          "amount": 360750
+        },
+        {
+          "no": "202608-001863",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "19/08",
+          "day": 19,
+          "amount": 5050500
+        },
+        {
+          "no": "202608-001871",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "20/08",
+          "day": 20,
+          "amount": 2020200
+        },
+        {
+          "no": "202608-001915",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "27/08",
+          "day": 27,
+          "amount": 6060600
+        },
+        {
+          "no": "202608-001712",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "04/08",
+          "day": 4,
+          "amount": 1665000
+        },
+        {
+          "no": "202608-001713",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "04/08",
+          "day": 4,
+          "amount": 432900
+        },
+        {
+          "no": "202608-001714",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "04/08",
+          "day": 4,
+          "amount": 52438176
+        },
+        {
+          "no": "202608-001916",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "24/08",
+          "day": 24,
+          "amount": 1265400
+        },
+        {
+          "no": "202608-001849",
+          "pic": "RIO",
+          "hospital": "RSUD MENGGALA KAB.TULANG BAWANG",
+          "date": "19/08",
+          "day": 19,
+          "amount": 360750
+        },
+        {
+          "no": "202608-001728",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "05/08",
+          "day": 5,
+          "amount": 14679750
+        },
+        {
+          "no": "202608-001763",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "10/08",
+          "day": 10,
+          "amount": 2974800
+        },
+        {
+          "no": "202608-001868",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "20/08",
+          "day": 20,
+          "amount": 11322000
+        },
+        {
+          "no": "202608-001870",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "20/08",
+          "day": 20,
+          "amount": 4095900
+        },
+        {
+          "no": "202608-001913",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "27/08",
+          "day": 27,
+          "amount": 12931500
+        },
+        {
+          "no": "202608-001930",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "31/08",
+          "day": 31,
+          "amount": 3086910
+        },
+        {
+          "no": "202608-001715",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "04/08",
+          "day": 4,
+          "amount": 8680200
+        },
+        {
+          "no": "202608-001716",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "04/08",
+          "day": 4,
+          "amount": 518925
+        },
+        {
+          "no": "202608-001896",
+          "pic": "RIO",
+          "hospital": "UTD Dinkes Mesuji",
+          "date": "03/08",
+          "day": 3,
+          "amount": 88039650
+        },
+        {
+          "no": "202608-001709",
+          "pic": "RIO",
+          "hospital": "UTD PMI BANDAR LAMPUNG",
+          "date": "03/08",
+          "day": 3,
+          "amount": 2359993
+        },
+        {
+          "no": "202608-001932",
+          "pic": "RIO",
+          "hospital": "UTD PMI BANDAR LAMPUNG",
+          "date": "31/08",
+          "day": 31,
+          "amount": 290145
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "name": "September",
+      "total": 497138478,
+      "count": 77,
+      "weeklyTotals": [
+        51510100,
+        238508867,
+        78899011,
+        15568003,
+        112652497
+      ],
+      "transactions": [
+        {
+          "no": "202609-001972",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "03/09",
+          "day": 3,
+          "amount": 5550000
+        },
+        {
+          "no": "202609-001974",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "03/09",
+          "day": 3,
+          "amount": 2308800
+        },
+        {
+          "no": "202609-002050",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "14/09",
+          "day": 14,
+          "amount": 965700
+        },
+        {
+          "no": "202609-002051",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "14/09",
+          "day": 14,
+          "amount": 21733800
+        },
+        {
+          "no": "202609-002052",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "14/09",
+          "day": 14,
+          "amount": 28815600
+        },
+        {
+          "no": "202609-002053",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "12/09",
+          "day": 12,
+          "amount": 1387500
+        },
+        {
+          "no": "202609-002111",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "21/09",
+          "day": 21,
+          "amount": 14374500
+        },
+        {
+          "no": "202609-002157",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "24/09",
+          "day": 24,
+          "amount": 449550
+        },
+        {
+          "no": "202609-002180",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "28/09",
+          "day": 28,
+          "amount": 488400
+        },
+        {
+          "no": "202609-002192",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "29/09",
+          "day": 29,
+          "amount": 84793122
+        },
+        {
+          "no": "202609-002193",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "14/09",
+          "day": 14,
+          "amount": 42396561
+        },
+        {
+          "no": "202609-002201",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "29/09",
+          "day": 29,
+          "amount": 3996000
+        },
+        {
+          "no": "202609-002205",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "29/09",
+          "day": 29,
+          "amount": 3546450
+        },
+        {
+          "no": "202609-002206",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "04/09",
+          "day": 4,
+          "amount": 1665000
+        },
+        {
+          "no": "202609-002207",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "14/09",
+          "day": 14,
+          "amount": 3313350
+        },
+        {
+          "no": "202609-002208",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "14/09",
+          "day": 14,
+          "amount": 1665000
+        },
+        {
+          "no": "202609-001979",
+          "pic": "RIO",
+          "hospital": "RSUD MENGGALA KAB.TULANG BAWANG",
+          "date": "04/09",
+          "day": 4,
+          "amount": 1298700
+        },
+        {
+          "no": "202609-002018",
+          "pic": "RIO",
+          "hospital": "RSUD MENGGALA KAB.TULANG BAWANG",
+          "date": "09/09",
+          "day": 9,
+          "amount": 8491500
+        },
+        {
+          "no": "202609-002135",
+          "pic": "RIO",
+          "hospital": "RSUD MENGGALA KAB.TULANG BAWANG",
+          "date": "22/09",
+          "day": 22,
+          "amount": 1128514
+        },
+        {
+          "no": "202609-001982",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "20/08",
+          "day": 20,
+          "amount": 36186000
+        },
+        {
+          "no": "202609-001985",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "14/08",
+          "day": 14,
+          "amount": 9046500
+        },
+        {
+          "no": "202609-002067",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "14/09",
+          "day": 14,
+          "amount": 45587700
+        },
+        {
+          "no": "202609-001959",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "02/09",
+          "day": 2,
+          "amount": 10434000
+        },
+        {
+          "no": "202609-002114",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "21/09",
+          "day": 21,
+          "amount": 1222776
+        },
+        {
+          "no": "202609-002210",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "29/09",
+          "day": 29,
+          "amount": 1585080
+        },
+        {
+          "no": "202609-002211",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "29/09",
+          "day": 29,
+          "amount": 3052500
+        },
+        {
+          "no": "202609-002012",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "08/09",
+          "day": 8,
+          "amount": 3263400
+        },
+        {
+          "no": "202609-002059",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "14/09",
+          "day": 14,
+          "amount": 6394710
+        },
+        {
+          "no": "202609-002086",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "16/09",
+          "day": 16,
+          "amount": 3330000
+        },
+        {
+          "no": "202609-002112",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "21/09",
+          "day": 21,
+          "amount": 7215000
+        },
+        {
+          "no": "202609-002113",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "21/09",
+          "day": 21,
+          "amount": 4342320
+        },
+        {
+          "no": "202609-002117",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "21/09",
+          "day": 21,
+          "amount": 294150
+        },
+        {
+          "no": "202609-002198",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "29/09",
+          "day": 29,
+          "amount": 3996000
+        },
+        {
+          "no": "202609-002199",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "29/09",
+          "day": 29,
+          "amount": 5429010
+        },
+        {
+          "no": "202609-002200",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "29/09",
+          "day": 29,
+          "amount": 1370850
+        },
+        {
+          "no": "202609-001949",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "01/09",
+          "day": 1,
+          "amount": 5039400
+        },
+        {
+          "no": "202609-002013",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "08/09",
+          "day": 8,
+          "amount": 1058440
+        },
+        {
+          "no": "202609-002047",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "14/09",
+          "day": 14,
+          "amount": 1744920
+        },
+        {
+          "no": "202609-002132",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "22/09",
+          "day": 22,
+          "amount": 1575090
+        },
+        {
+          "no": "202609-002145",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "22/09",
+          "day": 22,
+          "amount": 342712
+        },
+        {
+          "no": "202609-002215",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "30/09",
+          "day": 30,
+          "amount": 3450546
+        },
+        {
+          "no": "202609-002196",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "29/09",
+          "day": 29,
+          "amount": 1432939
+        },
+        {
+          "no": "202609-001975",
+          "pic": "RIO",
+          "hospital": "RS Umum Gladish Medical Center",
+          "date": "03/09",
+          "day": 3,
+          "amount": 2886000
+        },
+        {
+          "no": "202609-002141",
+          "pic": "RIO",
+          "hospital": "RS Umum Gladish Medical Center",
+          "date": "22/09",
+          "day": 22,
+          "amount": 1151070
+        },
+        {
+          "no": "202609-001961",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "02/09",
+          "day": 2,
+          "amount": 2422020
+        },
+        {
+          "no": "202609-002010",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "08/09",
+          "day": 8,
+          "amount": 607725
+        },
+        {
+          "no": "202609-002011",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "08/09",
+          "day": 8,
+          "amount": 41891400
+        },
+        {
+          "no": "202609-002036",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "11/09",
+          "day": 11,
+          "amount": 79920
+        },
+        {
+          "no": "202609-002056",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "14/09",
+          "day": 14,
+          "amount": 2453100
+        },
+        {
+          "no": "202609-002074",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "15/09",
+          "day": 15,
+          "amount": 1462425
+        },
+        {
+          "no": "202609-002085",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "16/09",
+          "day": 16,
+          "amount": 4438890
+        },
+        {
+          "no": "202609-002122",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "21/09",
+          "day": 21,
+          "amount": 159840
+        },
+        {
+          "no": "202609-002133",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "22/09",
+          "day": 22,
+          "amount": 2453100
+        },
+        {
+          "no": "202609-002134",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "22/09",
+          "day": 22,
+          "amount": 1939725
+        },
+        {
+          "no": "202609-002164",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "25/09",
+          "day": 25,
+          "amount": 699300
+        },
+        {
+          "no": "202609-002189",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "28/09",
+          "day": 28,
+          "amount": 344100
+        },
+        {
+          "no": "202609-001965",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "02/09",
+          "day": 2,
+          "amount": 3283430
+        },
+        {
+          "no": "202609-002042",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "11/09",
+          "day": 11,
+          "amount": 3242460
+        },
+        {
+          "no": "202609-002103",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "18/09",
+          "day": 18,
+          "amount": 4385710
+        },
+        {
+          "no": "202609-002045",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "12/09",
+          "day": 12,
+          "amount": 324675
+        },
+        {
+          "no": "202609-002058",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "14/09",
+          "day": 14,
+          "amount": 241425
+        },
+        {
+          "no": "202609-002151",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "23/09",
+          "day": 23,
+          "amount": 270562
+        },
+        {
+          "no": "202609-002037",
+          "pic": "RIO",
+          "hospital": "RSU  KARTINI",
+          "date": "11/09",
+          "day": 11,
+          "amount": 3820375
+        },
+        {
+          "no": "202609-002064",
+          "pic": "RIO",
+          "hospital": "RSU  KARTINI",
+          "date": "14/09",
+          "day": 14,
+          "amount": 522077
+        },
+        {
+          "no": "202609-001986",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "18/08",
+          "day": 18,
+          "amount": 1487400
+        },
+        {
+          "no": "202609-001996",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "07/09",
+          "day": 7,
+          "amount": 5975962
+        },
+        {
+          "no": "202609-002068",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "14/09",
+          "day": 14,
+          "amount": 4573755
+        },
+        {
+          "no": "202609-002069",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "14/09",
+          "day": 14,
+          "amount": 1695469
+        },
+        {
+          "no": "202609-002159",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "24/09",
+          "day": 24,
+          "amount": 4524082
+        },
+        {
+          "no": "202609-001962",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "02/09",
+          "day": 2,
+          "amount": 1028970
+        },
+        {
+          "no": "202609-002062",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "14/09",
+          "day": 14,
+          "amount": 1543455
+        },
+        {
+          "no": "202609-002063",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "14/09",
+          "day": 14,
+          "amount": 0
+        },
+        {
+          "no": "202609-002049",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT KHUSUS IBU DAN ANAK ASIH",
+          "date": "14/09",
+          "day": 14,
+          "amount": 1648350
+        },
+        {
+          "no": "202609-002161",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT KHUSUS IBU DAN ANAK ASIH",
+          "date": "24/09",
+          "day": 24,
+          "amount": 201798
+        },
+        {
+          "no": "202609-001997",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "07/09",
+          "day": 7,
+          "amount": 6981900
+        },
+        {
+          "no": "202609-001998",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "07/09",
+          "day": 7,
+          "amount": 250027
+        },
+        {
+          "no": "202609-001958",
+          "pic": "RIO",
+          "hospital": "UTD PMI BANDAR LAMPUNG",
+          "date": "02/09",
+          "day": 2,
+          "amount": 2385891
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "name": "Oktober",
+      "total": 376153042,
+      "count": 71,
+      "weeklyTotals": [
+        113861101,
+        66993822,
+        91165136,
+        100261795,
+        3871188
+      ],
+      "transactions": [
+        {
+          "no": "202610-002490",
+          "pic": "RIO",
+          "hospital": "Novi, Ny(RSUD.A.M)",
+          "date": "19/10",
+          "day": 19,
+          "amount": 60000
+        },
+        {
+          "no": "202610-002491",
+          "pic": "RIO",
+          "hospital": "Novi, Ny(RSUD.A.M)",
+          "date": "06/10",
+          "day": 6,
+          "amount": 150000
+        },
+        {
+          "no": "202610-002329",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "12/10",
+          "day": 12,
+          "amount": 10656000
+        },
+        {
+          "no": "202610-002474",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "28/10",
+          "day": 28,
+          "amount": 12105660
+        },
+        {
+          "no": "202610-002512",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "30/10",
+          "day": 30,
+          "amount": 1538460
+        },
+        {
+          "no": "202610-002246",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "05/10",
+          "day": 5,
+          "amount": 6199350
+        },
+        {
+          "no": "202610-002270",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "06/10",
+          "day": 6,
+          "amount": 1763790
+        },
+        {
+          "no": "202610-002273",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "07/10",
+          "day": 7,
+          "amount": 0
+        },
+        {
+          "no": "202610-002325",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "12/10",
+          "day": 12,
+          "amount": 3950490
+        },
+        {
+          "no": "202610-002334",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "13/10",
+          "day": 13,
+          "amount": 3374400
+        },
+        {
+          "no": "202610-002400",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "20/10",
+          "day": 20,
+          "amount": 14120809
+        },
+        {
+          "no": "202610-002433",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "23/10",
+          "day": 23,
+          "amount": 2862967
+        },
+        {
+          "no": "202610-002394",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "20/10",
+          "day": 20,
+          "amount": 499500
+        },
+        {
+          "no": "202610-002436",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "23/10",
+          "day": 23,
+          "amount": 5988450
+        },
+        {
+          "no": "202610-002292",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "08/10",
+          "day": 8,
+          "amount": 1478570
+        },
+        {
+          "no": "202610-002439",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "23/10",
+          "day": 23,
+          "amount": 4547781
+        },
+        {
+          "no": "202610-002432",
+          "pic": "RIO",
+          "hospital": "RS Umum Daerah Pesawaran",
+          "date": "22/10",
+          "day": 22,
+          "amount": 1653900
+        },
+        {
+          "no": "202610-002255",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "06/10",
+          "day": 6,
+          "amount": 13492050
+        },
+        {
+          "no": "202610-002274",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "07/10",
+          "day": 7,
+          "amount": 2453100
+        },
+        {
+          "no": "202610-002275",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "07/10",
+          "day": 7,
+          "amount": 1559550
+        },
+        {
+          "no": "202610-002282",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "07/10",
+          "day": 7,
+          "amount": 4019310
+        },
+        {
+          "no": "202610-002291",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "08/10",
+          "day": 8,
+          "amount": 25097100
+        },
+        {
+          "no": "202610-002319",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "12/10",
+          "day": 12,
+          "amount": 1243200
+        },
+        {
+          "no": "202610-002339",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "13/10",
+          "day": 13,
+          "amount": 710955
+        },
+        {
+          "no": "202610-002353",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "15/10",
+          "day": 15,
+          "amount": 5053830
+        },
+        {
+          "no": "202610-002354",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "15/10",
+          "day": 15,
+          "amount": 2453100
+        },
+        {
+          "no": "202610-002378",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "16/10",
+          "day": 16,
+          "amount": 3195135
+        },
+        {
+          "no": "202610-002401",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "20/10",
+          "day": 20,
+          "amount": 765345
+        },
+        {
+          "no": "202610-002410",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "21/10",
+          "day": 21,
+          "amount": 1226550
+        },
+        {
+          "no": "202610-002411",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "21/10",
+          "day": 21,
+          "amount": 5230042
+        },
+        {
+          "no": "202610-002419",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "22/10",
+          "day": 22,
+          "amount": 79920
+        },
+        {
+          "no": "202610-002449",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "26/10",
+          "day": 26,
+          "amount": 2453100
+        },
+        {
+          "no": "202610-002450",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "26/10",
+          "day": 26,
+          "amount": 607725
+        },
+        {
+          "no": "202610-002477",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "28/10",
+          "day": 28,
+          "amount": 5272500
+        },
+        {
+          "no": "202610-002470",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "27/10",
+          "day": 27,
+          "amount": 1661740
+        },
+        {
+          "no": "202610-002494",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "29/10",
+          "day": 29,
+          "amount": 2127920
+        },
+        {
+          "no": "202610-002229",
+          "pic": "RIO",
+          "hospital": "RSIA PURI ADHYA PARAMITA",
+          "date": "01/10",
+          "day": 1,
+          "amount": 2636250
+        },
+        {
+          "no": "202610-002278",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "07/10",
+          "day": 7,
+          "amount": 6962197
+        },
+        {
+          "no": "202610-002279",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "07/10",
+          "day": 7,
+          "amount": 333000
+        },
+        {
+          "no": "202610-002326",
+          "pic": "RIO",
+          "hospital": "RSIA PURI BETIK HATI",
+          "date": "12/10",
+          "day": 12,
+          "amount": 541125
+        },
+        {
+          "no": "202610-002290",
+          "pic": "RIO",
+          "hospital": "RSIA RESTU BUNDA",
+          "date": "08/10",
+          "day": 8,
+          "amount": 244200
+        },
+        {
+          "no": "202610-002272",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "07/10",
+          "day": 7,
+          "amount": 4334550
+        },
+        {
+          "no": "202610-002347",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "14/10",
+          "day": 14,
+          "amount": 6305355
+        },
+        {
+          "no": "202610-002348",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "14/10",
+          "day": 14,
+          "amount": 278332
+        },
+        {
+          "no": "202610-002479",
+          "pic": "RIO",
+          "hospital": "RSU AZ-ZAHRA",
+          "date": "28/10",
+          "day": 28,
+          "amount": 2127592
+        },
+        {
+          "no": "202610-002267",
+          "pic": "RIO",
+          "hospital": "RSU BELLEZA",
+          "date": "06/10",
+          "day": 6,
+          "amount": 834720
+        },
+        {
+          "no": "202610-002257",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "06/10",
+          "day": 6,
+          "amount": 965700
+        },
+        {
+          "no": "202610-002258",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "06/10",
+          "day": 6,
+          "amount": 34953900
+        },
+        {
+          "no": "202610-002259",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "06/10",
+          "day": 6,
+          "amount": 2317680
+        },
+        {
+          "no": "202610-002294",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "09/10",
+          "day": 9,
+          "amount": 1332000
+        },
+        {
+          "no": "202610-002488",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "27/10",
+          "day": 27,
+          "amount": 999000
+        },
+        {
+          "no": "202610-002489",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "06/10",
+          "day": 6,
+          "amount": 1831500
+        },
+        {
+          "no": "202610-002440",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "23/10",
+          "day": 23,
+          "amount": 4317900
+        },
+        {
+          "no": "202610-002472",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "28/10",
+          "day": 28,
+          "amount": 3563100
+        },
+        {
+          "no": "202610-002473",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "28/10",
+          "day": 28,
+          "amount": 16822360
+        },
+        {
+          "no": "202610-002309",
+          "pic": "RIO",
+          "hospital": "RSUD MENGGALA KAB.TULANG BAWANG",
+          "date": "09/10",
+          "day": 9,
+          "amount": 6293700
+        },
+        {
+          "no": "202610-002387",
+          "pic": "RIO",
+          "hospital": "RSUD MENGGALA KAB.TULANG BAWANG",
+          "date": "19/10",
+          "day": 19,
+          "amount": 9796305
+        },
+        {
+          "no": "202610-002458",
+          "pic": "RIO",
+          "hospital": "RSUD MENGGALA KAB.TULANG BAWANG",
+          "date": "26/10",
+          "day": 26,
+          "amount": 9190800
+        },
+        {
+          "no": "202610-002459",
+          "pic": "RIO",
+          "hospital": "RSUD MENGGALA KAB.TULANG BAWANG",
+          "date": "26/10",
+          "day": 26,
+          "amount": 8491500
+        },
+        {
+          "no": "202610-002228",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "01/10",
+          "day": 1,
+          "amount": 12859350
+        },
+        {
+          "no": "202610-002393",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "19/10",
+          "day": 19,
+          "amount": 45587700
+        },
+        {
+          "no": "202610-002226",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "01/10",
+          "day": 1,
+          "amount": 799200
+        },
+        {
+          "no": "202610-002288",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "08/10",
+          "day": 8,
+          "amount": 3601395
+        },
+        {
+          "no": "202610-002407",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "21/10",
+          "day": 21,
+          "amount": 799200
+        },
+        {
+          "no": "202610-002429",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "22/10",
+          "day": 22,
+          "amount": 1198800
+        },
+        {
+          "no": "202610-002379",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT KHUSUS IBU DAN ANAK ASIH",
+          "date": "19/10",
+          "day": 19,
+          "amount": 2377620
+        },
+        {
+          "no": "202610-002271",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "07/10",
+          "day": 7,
+          "amount": 13775100
+        },
+        {
+          "no": "202610-002331",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "13/10",
+          "day": 13,
+          "amount": 1887000
+        },
+        {
+          "no": "202610-002457",
+          "pic": "RIO",
+          "hospital": "UPD DINAS KESEHATAN MESUJI",
+          "date": "26/10",
+          "day": 26,
+          "amount": 16317000
+        },
+        {
+          "no": "202610-002227",
+          "pic": "RIO",
+          "hospital": "UTD PMI BANDAR LAMPUNG",
+          "date": "01/10",
+          "day": 1,
+          "amount": 1620804
+        },
+        {
+          "no": "202610-002509",
+          "pic": "RIO",
+          "hospital": "UTD PMI BANDAR LAMPUNG",
+          "date": "30/10",
+          "day": 30,
+          "amount": 204808
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "name": "November",
+      "total": 345816685,
+      "count": 61,
+      "weeklyTotals": [
+        63025840,
+        76997143,
+        149127866,
+        56665836,
+        0
+      ],
+      "transactions": [
+        {
+          "no": "202611-002519",
+          "pic": "RIO",
+          "hospital": "Novi, Ny(RSUD.A.M)",
+          "date": "02/11",
+          "day": 2,
+          "amount": 666000
+        },
+        {
+          "no": "202611-002561",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "05/11",
+          "day": 5,
+          "amount": 3996000
+        },
+        {
+          "no": "202611-002678",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "17/11",
+          "day": 17,
+          "amount": 10667100
+        },
+        {
+          "no": "202611-002679",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "17/11",
+          "day": 17,
+          "amount": 1287600
+        },
+        {
+          "no": "202611-002787",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "27/11",
+          "day": 27,
+          "amount": 3411030
+        },
+        {
+          "no": "202611-002521",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "02/11",
+          "day": 2,
+          "amount": 10381552
+        },
+        {
+          "no": "202611-002557",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "09/11",
+          "day": 9,
+          "amount": 2509710
+        },
+        {
+          "no": "202611-002589",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "09/11",
+          "day": 9,
+          "amount": 4916079
+        },
+        {
+          "no": "202611-002631",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "12/11",
+          "day": 12,
+          "amount": 2478075
+        },
+        {
+          "no": "202611-002632",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "12/11",
+          "day": 12,
+          "amount": 10545000
+        },
+        {
+          "no": "202611-002692",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "18/11",
+          "day": 18,
+          "amount": 7349865
+        },
+        {
+          "no": "202611-002714",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "20/11",
+          "day": 20,
+          "amount": 3469305
+        },
+        {
+          "no": "202611-002747",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "23/11",
+          "day": 23,
+          "amount": 1096680
+        },
+        {
+          "no": "202611-002523",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "02/11",
+          "day": 2,
+          "amount": 1776000
+        },
+        {
+          "no": "202611-002524",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "02/11",
+          "day": 2,
+          "amount": 1148850
+        },
+        {
+          "no": "202611-002541",
+          "pic": "RIO",
+          "hospital": "RS PANTI SECANTI",
+          "date": "04/11",
+          "day": 4,
+          "amount": 1440225
+        },
+        {
+          "no": "202611-002776",
+          "pic": "RIO",
+          "hospital": "RS PENAWAR MEDIKA",
+          "date": "26/11",
+          "day": 26,
+          "amount": 3398981
+        },
+        {
+          "no": "202611-002702",
+          "pic": "RIO",
+          "hospital": "RS Umum Daerah Pesawaran",
+          "date": "19/11",
+          "day": 19,
+          "amount": 1554000
+        },
+        {
+          "no": "202611-002520",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "02/11",
+          "day": 2,
+          "amount": 596625
+        },
+        {
+          "no": "202611-002562",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "05/11",
+          "day": 5,
+          "amount": 305250
+        },
+        {
+          "no": "202611-002599",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "10/11",
+          "day": 10,
+          "amount": 42363150
+        },
+        {
+          "no": "202611-002600",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "10/11",
+          "day": 10,
+          "amount": 4019310
+        },
+        {
+          "no": "202611-002601",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "10/11",
+          "day": 10,
+          "amount": 2453100
+        },
+        {
+          "no": "202611-002602",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "10/11",
+          "day": 10,
+          "amount": 1440225
+        },
+        {
+          "no": "202611-002656",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "16/11",
+          "day": 16,
+          "amount": 543900
+        },
+        {
+          "no": "202611-002657",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "16/11",
+          "day": 16,
+          "amount": 2015760
+        },
+        {
+          "no": "202611-002693",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "18/11",
+          "day": 18,
+          "amount": 3679650
+        },
+        {
+          "no": "202611-002694",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "18/11",
+          "day": 18,
+          "amount": 2190307
+        },
+        {
+          "no": "202611-002706",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "19/11",
+          "day": 19,
+          "amount": 1179375
+        },
+        {
+          "no": "202611-002753",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "24/11",
+          "day": 24,
+          "amount": 668220
+        },
+        {
+          "no": "202611-002754",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "24/11",
+          "day": 24,
+          "amount": 738427
+        },
+        {
+          "no": "202611-002755",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "24/11",
+          "day": 24,
+          "amount": 2453100
+        },
+        {
+          "no": "202611-002782",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "27/11",
+          "day": 27,
+          "amount": 1002330
+        },
+        {
+          "no": "202611-002793",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "27/11",
+          "day": 27,
+          "amount": 69930
+        },
+        {
+          "no": "202611-002751",
+          "pic": "RIO",
+          "hospital": "RS YUKUM MEDICAL CENTER",
+          "date": "23/11",
+          "day": 23,
+          "amount": 3585300
+        },
+        {
+          "no": "202611-002532",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "03/11",
+          "day": 3,
+          "amount": 3544300
+        },
+        {
+          "no": "202611-002736",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "23/11",
+          "day": 23,
+          "amount": 3505450
+        },
+        {
+          "no": "202611-002748",
+          "pic": "RIO",
+          "hospital": "RS. ASY-SYIFA MEDIKA",
+          "date": "23/11",
+          "day": 23,
+          "amount": 3719660
+        },
+        {
+          "no": "202611-002533",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "03/11",
+          "day": 3,
+          "amount": 2797200
+        },
+        {
+          "no": "202611-002534",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "03/11",
+          "day": 3,
+          "amount": 15256950
+        },
+        {
+          "no": "202611-002535",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "03/11",
+          "day": 3,
+          "amount": 4633140
+        },
+        {
+          "no": "202611-002658",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "16/11",
+          "day": 16,
+          "amount": 4107000
+        },
+        {
+          "no": "202611-002659",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "16/11",
+          "day": 16,
+          "amount": 1121100
+        },
+        {
+          "no": "202611-002660",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "16/11",
+          "day": 16,
+          "amount": 3441000
+        },
+        {
+          "no": "202611-002665",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "05/11",
+          "day": 5,
+          "amount": 2331000
+        },
+        {
+          "no": "202611-002710",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "19/11",
+          "day": 19,
+          "amount": 8519250
+        },
+        {
+          "no": "202611-002766",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "25/11",
+          "day": 25,
+          "amount": 4107000
+        },
+        {
+          "no": "202611-002655",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "16/11",
+          "day": 16,
+          "amount": 36208954
+        },
+        {
+          "no": "202611-002637",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "13/11",
+          "day": 13,
+          "amount": 4384500
+        },
+        {
+          "no": "202611-002671",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "17/11",
+          "day": 17,
+          "amount": 45587700
+        },
+        {
+          "no": "202611-002746",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "23/11",
+          "day": 23,
+          "amount": 4115880
+        },
+        {
+          "no": "202611-002765",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT ADVENT BANDAR LAMPUNG",
+          "date": "25/11",
+          "day": 25,
+          "amount": 514485
+        },
+        {
+          "no": "202611-002735",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT KHUSUS IBU DAN ANAK ASIH",
+          "date": "23/11",
+          "day": 23,
+          "amount": 736263
+        },
+        {
+          "no": "202611-002537",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "03/11",
+          "day": 3,
+          "amount": 13492050
+        },
+        {
+          "no": "202611-002538",
+          "pic": "RIO",
+          "hospital": "RUMAH SAKIT MITRA HUSADA",
+          "date": "03/11",
+          "day": 3,
+          "amount": 188700
+        },
+        {
+          "no": "202611-002695",
+          "pic": "RIO",
+          "hospital": "UPD DINAS KESEHATAN MESUJI",
+          "date": "18/11",
+          "day": 18,
+          "amount": 13653000
+        },
+        {
+          "no": "202611-002696",
+          "pic": "RIO",
+          "hospital": "UPD DINAS KESEHATAN MESUJI",
+          "date": "18/11",
+          "day": 18,
+          "amount": 2553000
+        },
+        {
+          "no": "202611-002749",
+          "pic": "RIO",
+          "hospital": "UPD DINAS KESEHATAN MESUJI",
+          "date": "23/11",
+          "day": 23,
+          "amount": 20479500
+        },
+        {
+          "no": "202611-002750",
+          "pic": "RIO",
+          "hospital": "UPD DINAS KESEHATAN MESUJI",
+          "date": "23/11",
+          "day": 23,
+          "amount": 3063600
+        },
+        {
+          "no": "202611-002518",
+          "pic": "RIO",
+          "hospital": "UTD PMI BANDAR LAMPUNG",
+          "date": "02/11",
+          "day": 2,
+          "amount": 471998
+        },
+        {
+          "no": "202611-002625",
+          "pic": "RIO",
+          "hospital": "UTD PMI BANDAR LAMPUNG",
+          "date": "12/11",
+          "day": 12,
+          "amount": 1887994
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "name": "Desember",
+      "total": 368021329,
+      "count": 38,
+      "weeklyTotals": [
+        132734741,
+        30277525,
+        205009063,
+        0,
+        0
+      ],
+      "transactions": [
+        {
+          "no": "202612-002981",
+          "pic": "RIO",
+          "hospital": "DINAS KESEHATAN KAB.MESUJI",
+          "date": "18/12",
+          "day": 18,
+          "amount": 149656860
+        },
+        {
+          "no": "202612-002827",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "03/12",
+          "day": 3,
+          "amount": 10667100
+        },
+        {
+          "no": "202612-002828",
+          "pic": "RIO",
+          "hospital": "RS AKA MEDIKA",
+          "date": "03/12",
+          "day": 3,
+          "amount": 1585080
+        },
+        {
+          "no": "202612-002800",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "02/12",
+          "day": 2,
+          "amount": 13769661
+        },
+        {
+          "no": "202612-002826",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "03/12",
+          "day": 3,
+          "amount": 4054552
+        },
+        {
+          "no": "202612-002886",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "09/12",
+          "day": 9,
+          "amount": 5463364
+        },
+        {
+          "no": "202612-002947",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "15/12",
+          "day": 15,
+          "amount": 8794530
+        },
+        {
+          "no": "202612-002965",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "17/12",
+          "day": 17,
+          "amount": 4708342
+        },
+        {
+          "no": "202612-002986",
+          "pic": "RIO",
+          "hospital": "RS GRIYA MEDIKA DOMPET DHUAFA",
+          "date": "18/12",
+          "day": 18,
+          "amount": 1727271
+        },
+        {
+          "no": "202612-002801",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "02/12",
+          "day": 2,
+          "amount": 4019310
+        },
+        {
+          "no": "202612-002802",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "02/12",
+          "day": 2,
+          "amount": 15379050
+        },
+        {
+          "no": "202612-002842",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "04/12",
+          "day": 4,
+          "amount": 699300
+        },
+        {
+          "no": "202612-002856",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "07/12",
+          "day": 7,
+          "amount": 3679650
+        },
+        {
+          "no": "202612-002857",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "07/12",
+          "day": 7,
+          "amount": 2880450
+        },
+        {
+          "no": "202612-002858",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "07/12",
+          "day": 7,
+          "amount": 954600
+        },
+        {
+          "no": "202612-002867",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "07/12",
+          "day": 7,
+          "amount": 23210100
+        },
+        {
+          "no": "202612-002873",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "08/12",
+          "day": 8,
+          "amount": 170496
+        },
+        {
+          "no": "202612-002929",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "14/12",
+          "day": 14,
+          "amount": 3679650
+        },
+        {
+          "no": "202612-002930",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "14/12",
+          "day": 14,
+          "amount": 1079475
+        },
+        {
+          "no": "202612-002939",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "15/12",
+          "day": 15,
+          "amount": 374625
+        },
+        {
+          "no": "202612-002966",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "17/12",
+          "day": 17,
+          "amount": 305250
+        },
+        {
+          "no": "202612-002976",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "17/12",
+          "day": 17,
+          "amount": 4019310
+        },
+        {
+          "no": "202612-002987",
+          "pic": "RIO",
+          "hospital": "RS URIP SUMOHARJO",
+          "date": "18/12",
+          "day": 18,
+          "amount": 21181575
+        },
+        {
+          "no": "202612-002832",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "03/12",
+          "day": 3,
+          "amount": 10289700
+        },
+        {
+          "no": "202612-002833",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "03/12",
+          "day": 3,
+          "amount": 4928400
+        },
+        {
+          "no": "202612-002988",
+          "pic": "RIO",
+          "hospital": "RSUD Dr. Hi. ABDUL MOELOEK",
+          "date": "16/12",
+          "day": 16,
+          "amount": 0
+        },
+        {
+          "no": "202612-002798",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "02/12",
+          "day": 2,
+          "amount": 3801750
+        },
+        {
+          "no": "202612-002799",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "02/12",
+          "day": 2,
+          "amount": 6416776
+        },
+        {
+          "no": "202612-002829",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "03/12",
+          "day": 3,
+          "amount": 2997000
+        },
+        {
+          "no": "202612-002830",
+          "pic": "RIO",
+          "hospital": "RSUD JEND. AHMAD YANI",
+          "date": "03/12",
+          "day": 3,
+          "amount": 1387500
+        },
+        {
+          "no": "202612-002843",
+          "pic": "RIO",
+          "hospital": "RSUD MENGGALA KAB.TULANG BAWANG",
+          "date": "04/12",
+          "day": 4,
+          "amount": 2477520
+        },
+        {
+          "no": "202612-002839",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "04/12",
+          "day": 4,
+          "amount": 17177250
+        },
+        {
+          "no": "202612-002903",
+          "pic": "RIO",
+          "hospital": "RSUD PRINGSEWU",
+          "date": "10/12",
+          "day": 10,
+          "amount": 0
+        },
+        {
+          "no": "202612-002899",
+          "pic": "RIO",
+          "hospital": "UPD DINAS KESEHATAN MESUJI",
+          "date": "10/12",
+          "day": 10,
+          "amount": 4595400
+        },
+        {
+          "no": "202612-002914",
+          "pic": "RIO",
+          "hospital": "UPD DINAS KESEHATAN MESUJI",
+          "date": "11/12",
+          "day": 11,
+          "amount": 15289140
+        },
+        {
+          "no": "202612-002950",
+          "pic": "RIO",
+          "hospital": "UPD DINAS KESEHATAN MESUJI",
+          "date": "16/12",
+          "day": 16,
+          "amount": 14241300
+        },
+        {
+          "no": "202612-002803",
+          "pic": "RIO",
+          "hospital": "UTD PMI BANDAR LAMPUNG",
+          "date": "02/12",
+          "day": 2,
+          "amount": 471998
+        },
+        {
+          "no": "202612-002831",
+          "pic": "RIO",
+          "hospital": "UTD PMI BANDAR LAMPUNG",
+          "date": "03/12",
+          "day": 3,
+          "amount": 1887994
+        }
+      ]
+    }
+  ],
+  "quarters": [
+    {
+      "label": "Q1",
+      "total": 842457910
+    },
+    {
+      "label": "Q2",
+      "total": 1266822719
+    },
+    {
+      "label": "Q3",
+      "total": 1651927116
+    },
+    {
+      "label": "Q4",
+      "total": 1089991056
+    }
+  ],
+  "kendala": [
+    "Ada berbagai merek baru dengan harga yang jauh lebih murah",
+    "Terhambatnya pembayaran piutang Rumah Sakit"
+  ],
+  "prospek": [
+    "Pmi lamsel",
+    "RS Urip Sumoharjo",
+    "RS Urip gedong tataan",
+    "Labkesda Mesuji",
+    "Labkesda Pringsewu"
+  ]
+}
