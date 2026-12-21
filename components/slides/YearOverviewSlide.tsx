@@ -40,20 +40,17 @@ export default function YearOverviewSlide({ report }: { report: AnnualReport }) 
           {/* Grafik */}
           <motion.section
             variants={item}
-            aria-label="Grafik omzet bulanan 2026"
+            aria-label={`Grafik omzet bulanan ${report.year}`}
             className="row-span-1 flex min-h-0 flex-col border-stijl-black p-3 md:col-span-8 md:border-r-2 md:p-5"
           >
             <div className="mb-2 flex items-end justify-between gap-4">
               <div>
-                <StijlLabel className="text-stijl-grey">Realisasi per bulan</StijlLabel>
-                <h2 className="mt-1 font-display text-2xl font-bold uppercase tracking-tight md:text-3xl">Omzet 2026</h2>
-              </div>
-              <div className="hidden items-center gap-2 font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-stijl-grey sm:flex">
-                <span className="h-2 w-6 bg-stijl-red" /> Target
+                <StijlLabel className="text-stijl-black/70">Realisasi per bulan</StijlLabel>
+                <h2 className="mt-1 font-display text-2xl font-bold uppercase tracking-tight md:text-3xl">Omzet {report.year}</h2>
               </div>
             </div>
             <div className="min-h-[14rem] flex-1">
-              <AnnualChart months={report.months} targetMonthly={report.targetMonthly} />
+              <AnnualChart months={report.months} targetMonthly={report.targetMonthly} year={report.year} />
             </div>
           </motion.section>
 
@@ -82,7 +79,7 @@ export default function YearOverviewSlide({ report }: { report: AnnualReport }) 
               </div>
             </div>
             <div className="flex items-center justify-between border-t-2 border-stijl-black bg-stijl-white px-4 py-3 md:px-5">
-              <StijlLabel className="text-stijl-grey">Target / bulan</StijlLabel>
+              <StijlLabel className="text-stijl-black/70">Target / bulan</StijlLabel>
               <p className="font-mono text-xs font-bold tabular-nums">Rp {idr(report.targetMonthly)}</p>
             </div>
           </motion.aside>

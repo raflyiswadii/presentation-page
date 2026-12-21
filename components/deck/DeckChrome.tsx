@@ -11,7 +11,7 @@ export function DeckHeader({ slide, index, total }: { slide: DeckSlide; index: n
           <p className="truncate font-display text-lg font-bold uppercase tracking-tight">{slide.title}</p>
         )}
         {slide.subtitle && (
-          <p className="truncate font-mono text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-stijl-grey">
+          <p className="truncate font-mono text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-stijl-black/70">
             {slide.subtitle}
           </p>
         )}
@@ -38,36 +38,41 @@ export function DeckFooter({
     "flex flex-1 items-center justify-center gap-2 py-3 font-display text-xs font-bold uppercase tracking-[0.2em] transition-colors md:py-4 md:text-sm";
 
   return (
-    <footer className="z-20 flex shrink-0 items-stretch border-t-[3px] border-stijl-black bg-stijl-white">
-      <button
-        type="button"
-        onClick={onPrev}
-        disabled={index === 0}
-        className={`${base} border-r-[3px] border-stijl-black ${
-          index === 0
-            ? "cursor-not-allowed text-stijl-grey/50"
-            : "hover:bg-stijl-red hover:text-stijl-black"
-        }`}
-      >
-        ← Sebelumnya
-      </button>
-
-      <div className="flex items-center justify-center bg-stijl-blue px-5 py-3 font-mono text-sm font-bold text-stijl-white md:px-8">
-        {String(index + 1).padStart(2, "0")} / {String(total).padStart(2, "0")}
+    <footer className="z-20 flex shrink-0 flex-col border-t-[3px] border-stijl-black bg-stijl-white">
+      <div className="h-1 w-full bg-stijl-white" aria-hidden="true">
+        <div
+          data-testid="deck-progress"
+          className="h-1 bg-stijl-red transition-[width] duration-300"
+          style={{ width: `${((index + 1) / total) * 100}%` }}
+        />
       </div>
+      <div className="flex items-stretch">
+        <button
+          type="button"
+          onClick={onPrev}
+          disabled={index === 0}
+          className={`${base} border-r-[3px] border-stijl-black ${
+            index === 0 ? "cursor-not-allowed text-stijl-grey/50" : "hover:bg-stijl-red hover:text-stijl-black"
+          }`}
+        >
+          ← Sebelumnya
+        </button>
 
-      <button
-        type="button"
-        onClick={onNext}
-        disabled={index === total - 1}
-        className={`${base} border-l-[3px] border-stijl-black ${
-          index === total - 1
-            ? "cursor-not-allowed text-stijl-grey/50"
-            : "hover:bg-stijl-yellow hover:text-stijl-black"
-        }`}
-      >
-        Selanjutnya →
-      </button>
+        <div className="flex items-center justify-center bg-stijl-blue px-5 py-3 font-mono text-sm font-bold text-stijl-white md:px-8">
+          {String(index + 1).padStart(2, "0")} / {String(total).padStart(2, "0")}
+        </div>
+
+        <button
+          type="button"
+          onClick={onNext}
+          disabled={index === total - 1}
+          className={`${base} border-l-[3px] border-stijl-black ${
+            index === total - 1 ? "cursor-not-allowed text-stijl-grey/50" : "hover:bg-stijl-yellow hover:text-stijl-black"
+          }`}
+        >
+          Selanjutnya →
+        </button>
+      </div>
     </footer>
   );
 }

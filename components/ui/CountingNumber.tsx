@@ -1,5 +1,5 @@
 import React, { useEffect, useRef } from "react";
-import { animate } from "framer-motion";
+import { animate, useReducedMotion } from "framer-motion";
 
 interface CountingNumberProps {
   value: number;
@@ -21,6 +21,7 @@ export function CountingNumber({
   ...props
 }: CountingNumberProps) {
   const ref = useRef<HTMLElement | null>(null);
+  const reduceMotion = useReducedMotion();
 
   useEffect(() => {
     const formatRupiah = (val: number) => {
@@ -32,21 +33,24 @@ export function CountingNumber({
       }).format(val);
     };
 
+    const format = (val: number) =>
+      `${formatString === "rupiah" ? formatRupiah(Math.round(val)) : Math.round(val)}${suffix}`;
+
+    if (reduceMotion) {
+      if (ref.current) ref.current.textContent = format(value);
+      return;
+    }
+
     const controls = animate(0, value, {
       duration,
       ease: "easeOut",
       onUpdate: (latest) => {
-        if (ref.current) {
-          const formatted = formatString === "rupiah" 
-            ? formatRupiah(Math.round(latest))
-            : Math.round(latest);
-          ref.current.textContent = `${formatted}${suffix}`;
-        }
+        if (ref.current) ref.current.textContent = format(latest);
       },
     });
 
     return controls.stop;
-  }, [value, duration, suffix, formatString]);
+  }, [value, duration, suffix, formatString, reduceMotion]);
 
   return <Component ref={ref} className={className} {...props}>0{suffix}</Component>;
 }

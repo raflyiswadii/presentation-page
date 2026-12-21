@@ -2,7 +2,14 @@
 
 import { useCallback, useEffect, useState } from "react";
 import type { ReactNode } from "react";
-import { AnimatePresence, motion, useDragControls, type Variants } from "framer-motion";
+import {
+  AnimatePresence,
+  MotionConfig,
+  motion,
+  useDragControls,
+  useReducedMotion,
+  type Variants,
+} from "framer-motion";
 import { DeckFooter, DeckHeader } from "./DeckChrome";
 
 export type DeckSlide = {
@@ -22,28 +29,38 @@ const slideVariants: Variants = {
   exit: (direction: number) => ({ x: direction < 0 ? "100%" : "-100%" }),
 };
 
+type Position = { current: number; direction: number };
+
 export default function PresentationViewer({ slides }: { slides: DeckSlide[] }) {
-  const [current, setCurrent] = useState(0);
-  const [direction, setDirection] = useState(1);
+  const [position, setPosition] = useState<Position>({ current: 0, direction: 1 });
   const total = slides.length;
   const dragControls = useDragControls();
+  const reduceMotion = useReducedMotion();
+  const { current, direction } = position;
+
+  const nextSlide = useCallback(() => {
+    setPosition((prev) => (prev.current < total - 1 ? { current: prev.current + 1, direction: 1 } : prev));
+  }, [total]);
+
+  const prevSlide = useCallback(() => {
+    setPosition((prev) => (prev.current > 0 ? { current: prev.current - 1, direction: -1 } : prev));
+  }, []);
 
   const goTo = useCallback(
     (index: number) => {
-      setCurrent((prev) => {
+      setPosition((prev) => {
         const clamped = Math.min(Math.max(index, 0), total - 1);
-        if (clamped !== prev) setDirection(clamped > prev ? 1 : -1);
-        return clamped;
+        if (clamped === prev.current) return prev;
+        return { current: clamped, direction: clamped > prev.current ? 1 : -1 };
       });
     },
     [total],
   );
 
-  const nextSlide = useCallback(() => goTo(current + 1), [current, goTo]);
-  const prevSlide = useCallback(() => goTo(current - 1), [current, goTo]);
-
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
+      // Jangan rebut keyboard dari area scroll (tabel transaksi).
+      if ((event.target as HTMLElement)?.closest?.("[data-no-swipe]")) return;
       if (event.key === "ArrowRight") nextSlide();
       if (event.key === "ArrowLeft") prevSlide();
       if (event.key === "Home") goTo(0);
@@ -56,51 +73,55 @@ export default function PresentationViewer({ slides }: { slides: DeckSlide[] }) 
   const slide = slides[current];
 
   return (
-    <div className="flex min-h-[100dvh] flex-col overflow-hidden bg-stijl-white text-stijl-black">
-      <DeckHeader slide={slide} index={current} total={total} />
+    <MotionConfig reducedMotion="user">
+      <div className="flex min-h-[100dvh] flex-col overflow-hidden bg-stijl-white text-stijl-black">
+        <DeckHeader slide={slide} index={current} total={total} />
 
-      <div className="relative min-h-0 flex-1 overflow-hidden">
-        <AnimatePresence initial={false} custom={direction}>
-          <motion.div
-            key={slide.key}
-            custom={direction}
-            variants={slideVariants}
-            initial="enter"
-            animate="center"
-            exit="exit"
-            transition={{ x: { type: "tween", duration: 0.48, ease: [0.25, 1, 0.5, 1] } }}
-            drag="x"
-            dragControls={dragControls}
-            dragListener={false}
-            onPointerDownCapture={(event) => {
-              const target = event.target as HTMLElement;
-              if (!target.closest("[data-no-swipe]")) dragControls.start(event.nativeEvent);
-            }}
-            dragConstraints={{ left: 0, right: 0 }}
-            dragElastic={1}
-            onDragEnd={(_, { offset, velocity }) => {
-              const swipe = swipePower(offset.x, velocity.x);
-              if (swipe < -swipeConfidenceThreshold) nextSlide();
-              else if (swipe > swipeConfidenceThreshold) prevSlide();
-            }}
-            className="absolute inset-0 cursor-grab active:cursor-grabbing"
-          >
-            {slide.content}
-          </motion.div>
-        </AnimatePresence>
+        <div className="relative min-h-0 flex-1 overflow-hidden">
+          <AnimatePresence initial={false} custom={direction}>
+            <motion.div
+              key={slide.key}
+              custom={direction}
+              variants={slideVariants}
+              initial="enter"
+              animate="center"
+              exit="exit"
+              transition={{ x: { type: "tween", duration: 0.48, ease: [0.25, 1, 0.5, 1] } }}
+              drag="x"
+              dragControls={dragControls}
+              dragListener={false}
+              onPointerDownCapture={(event) => {
+                const target = event.target as HTMLElement;
+                if (!target.closest("[data-no-swipe]")) dragControls.start(event.nativeEvent);
+              }}
+              dragConstraints={{ left: 0, right: 0 }}
+              dragElastic={1}
+              onDragEnd={(_, { offset, velocity }) => {
+                const swipe = swipePower(offset.x, velocity.x);
+                if (swipe < -swipeConfidenceThreshold) nextSlide();
+                else if (swipe > swipeConfidenceThreshold) prevSlide();
+              }}
+              className="absolute inset-0 cursor-grab active:cursor-grabbing"
+            >
+              {slide.content}
+            </motion.div>
+          </AnimatePresence>
 
-        {/* Blok hitam menyapu tiap transisi slide */}
-        <motion.div
-          key={`wipe-${current}`}
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 z-30 bg-stijl-black"
-          initial={{ clipPath: "inset(0 0 0 0)" }}
-          animate={{ clipPath: "inset(0 0 0 100%)" }}
-          transition={{ duration: 0.48, ease: [0.25, 1, 0.5, 1] }}
-        />
+          {/* Blok hitam menyapu tiap transisi slide */}
+          {!reduceMotion && (
+            <motion.div
+              key={`wipe-${current}`}
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 z-30 bg-stijl-black"
+              initial={{ clipPath: current === 0 ? "inset(0 0 0 100%)" : "inset(0 0 0 0)" }}
+              animate={{ clipPath: "inset(0 0 0 100%)" }}
+              transition={{ duration: 0.48, ease: [0.25, 1, 0.5, 1] }}
+            />
+          )}
+        </div>
+
+        <DeckFooter index={current} total={total} onPrev={prevSlide} onNext={nextSlide} />
       </div>
-
-      <DeckFooter index={current} total={total} onPrev={prevSlide} onNext={nextSlide} />
-    </div>
+    </MotionConfig>
   );
 }
