@@ -1,6 +1,19 @@
 @import "tailwindcss";
 
 @theme {
+  /* De Stijl palette */
+  --color-stijl-red: #FF0000;
+  --color-stijl-blue: #0000FF;
+  --color-stijl-yellow: #FFFF00;
+  --color-stijl-black: #0B0B0B;
+  --color-stijl-white: #FFFFFF;
+  --color-stijl-grey: #808080;
+
+  --font-display: var(--font-inter);
+  --font-body: var(--font-inter);
+  --font-mono: var(--font-jetbrains);
+
+  /* TODO: hapus token lama setelah Task 9 */
   --color-primary: #F3F6F3;
   --color-secondary: #0E2116;
   --color-accent: #2A4E35;
@@ -9,10 +22,6 @@
   --color-text-primary: #111827;
   --color-text-secondary: #4B5563;
   --color-border: #E5E7EB;
-
-  --font-display: var(--font-dm-sans);
-  --font-body: var(--font-playfair);
-  --font-mono: var(--font-jetbrains);
 }
 
 body {
@@ -30,7 +39,7 @@ body {
   -webkit-touch-callout: default;
 }
 
-/* Base utility for borders */
+/* TODO: hapus setelah Task 9 - dipakai slide lama */
 .swiss-border {
   border: 1px solid var(--color-border);
 }
