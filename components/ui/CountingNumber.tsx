@@ -8,19 +8,19 @@ interface CountingNumberProps {
   className?: string;
   formatString?: "number" | "rupiah";
   as?: React.ElementType;
-  [x: string]: any;
+  [x: string]: unknown;
 }
 
-export function CountingNumber({ 
-  value, 
-  suffix = "", 
-  duration = 1.5, 
-  className = "", 
+export function CountingNumber({
+  value,
+  suffix = "",
+  duration = 1.5,
+  className = "",
   formatString = "number",
   as: Component = "span",
   ...props
 }: CountingNumberProps) {
-  const ref = useRef<any>(null);
+  const ref = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
     const formatRupiah = (val: number) => {

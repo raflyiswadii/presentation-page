@@ -38,7 +38,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="id" className={`${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col font-body bg-background text-text-primary">{children}</body>
+      <body className="min-h-full flex flex-col font-body bg-stijl-white text-stijl-black">{children}</body>
     </html>
   );
 }

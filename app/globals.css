@@ -12,21 +12,11 @@
   --font-display: var(--font-inter);
   --font-body: var(--font-inter);
   --font-mono: var(--font-jetbrains);
-
-  /* TODO: hapus token lama setelah Task 9 */
-  --color-primary: #F3F6F3;
-  --color-secondary: #0E2116;
-  --color-accent: #2A4E35;
-  --color-background: #EBEDE9;
-  --color-surface: #F3F6F3;
-  --color-text-primary: #111827;
-  --color-text-secondary: #4B5563;
-  --color-border: #E5E7EB;
 }
 
 body {
-  background-color: var(--color-background);
-  color: var(--color-text-primary);
+  background-color: var(--color-stijl-white);
+  color: var(--color-stijl-black);
   font-family: var(--font-body), Arial, Helvetica, sans-serif;
   overflow-x: hidden;
   user-select: none;
@@ -37,25 +27,4 @@ body {
 .selectable {
   user-select: text;
   -webkit-touch-callout: default;
-}
-
-/* TODO: hapus setelah Task 9 - dipakai slide lama */
-.swiss-border {
-  border: 1px solid var(--color-border);
-}
-
-.swiss-border-b {
-  border-bottom: 1px solid var(--color-border);
-}
-
-.swiss-border-r {
-  border-right: 1px solid var(--color-border);
-}
-
-.swiss-border-t {
-  border-top: 1px solid var(--color-border);
-}
-
-.swiss-border-l {
-  border-left: 1px solid var(--color-border);
 }
