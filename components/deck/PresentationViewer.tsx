@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import type { ReactNode } from "react";
-import { AnimatePresence, motion, type Variants } from "framer-motion";
+import { AnimatePresence, motion, useDragControls, type Variants } from "framer-motion";
 import { DeckFooter, DeckHeader } from "./DeckChrome";
 
 export type DeckSlide = {
@@ -26,6 +26,7 @@ export default function PresentationViewer({ slides }: { slides: DeckSlide[] }) 
   const [current, setCurrent] = useState(0);
   const [direction, setDirection] = useState(1);
   const total = slides.length;
+  const dragControls = useDragControls();
 
   const goTo = useCallback(
     (index: number) => {
@@ -69,6 +70,12 @@ export default function PresentationViewer({ slides }: { slides: DeckSlide[] }) 
             exit="exit"
             transition={{ x: { type: "tween", duration: 0.48, ease: [0.25, 1, 0.5, 1] } }}
             drag="x"
+            dragControls={dragControls}
+            dragListener={false}
+            onPointerDownCapture={(event) => {
+              const target = event.target as HTMLElement;
+              if (!target.closest("[data-no-swipe]")) dragControls.start(event.nativeEvent);
+            }}
             dragConstraints={{ left: 0, right: 0 }}
             dragElastic={1}
             onDragEnd={(_, { offset, velocity }) => {
