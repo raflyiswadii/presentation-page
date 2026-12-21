@@ -1,5 +1,6 @@
 import PresentationViewer, { type DeckSlide } from "@/components/deck/PresentationViewer";
 import CoverSlide from "@/components/slides/CoverSlide";
+import YearOverviewSlide from "@/components/slides/YearOverviewSlide";
 import { StijlBlock, StijlFrame, StijlLabel } from "@/components/ui/StijlBlock";
 import { annualReport } from "@/lib/annualReport";
 
@@ -14,6 +15,14 @@ export default function Home() {
   const january = annualReport.months[0];
 
   const slides: DeckSlide[] = [
+    {
+      key: "demo-year",
+      section: "Tahunan",
+      title: "Gambaran Tahun 2026",
+      subtitle: "Realisasi vs target",
+      content: <YearOverviewSlide report={annualReport} />,
+    },
+
     {
       key: "demo-cover",
       section: "Cover",
