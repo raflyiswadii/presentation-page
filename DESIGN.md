@@ -53,7 +53,7 @@ Token (`lib/motion.ts`):
 
 Idiom yang dipakai:
 
-0. **Curtain intro** — tirai grid Mondrian menutup layar saat pertama dimuat; satu band hitam berisi judul, lalu tiap panel keluar ke arah berbeda dengan stagger 70ms (pola *curtain reveal*).
+0. **Curtain intro** — tirai grid Mondrian menutup layar saat pertama dimuat dan **baru terbuka setelah klik**; band hitam berisi judul + hint, lalu tiap panel keluar ke arah berbeda dengan stagger 70ms (pola *curtain reveal*).
 1. **Geometric wipe transition** — saat pindah slide, blok hitam menyapu keluar diikuti tepi merah; arah mengikuti arah navigasi.
 2. **Masked line reveal** — judul besar muncul dengan `translateY(110%)` di dalam `overflow-hidden` (per baris, delay 100ms).
 3. **Block grow** — panel warna/bar chart tumbuh dari tepi (`scaleY`/`clipPath` inset bawah).
