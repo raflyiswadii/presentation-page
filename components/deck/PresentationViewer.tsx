@@ -107,16 +107,26 @@ export default function PresentationViewer({ slides }: { slides: DeckSlide[] }) 
             </motion.div>
           </AnimatePresence>
 
-          {/* Blok hitam menyapu tiap transisi slide */}
+          {/* Wipe transisi: blok hitam menyapu keluar, tepi merah menyusul */}
           {!reduceMotion && (
-            <motion.div
-              key={`wipe-${current}`}
-              aria-hidden="true"
-              className="pointer-events-none absolute inset-0 z-30 bg-stijl-black"
-              initial={{ clipPath: current === 0 ? "inset(0 0 0 100%)" : "inset(0 0 0 0)" }}
-              animate={{ clipPath: "inset(0 0 0 100%)" }}
-              transition={{ duration: 0.48, ease: [0.25, 1, 0.5, 1] }}
-            />
+            <>
+              <motion.div
+                key={`wipe-red-${current}`}
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 z-20 bg-stijl-red"
+                initial={{ clipPath: current === 0 ? "inset(0 0 0 100%)" : "inset(0 0 0 0)" }}
+                animate={{ clipPath: direction > 0 ? "inset(0 0 0 100%)" : "inset(0 100% 0 0)" }}
+                transition={{ duration: 0.56, ease: [0.25, 1, 0.5, 1] }}
+              />
+              <motion.div
+                key={`wipe-black-${current}`}
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 z-30 bg-stijl-black"
+                initial={{ clipPath: current === 0 ? "inset(0 0 0 100%)" : "inset(0 0 0 0)" }}
+                animate={{ clipPath: direction > 0 ? "inset(0 0 0 100%)" : "inset(0 100% 0 0)" }}
+                transition={{ duration: 0.42, ease: [0.25, 1, 0.5, 1] }}
+              />
+            </>
           )}
         </div>
 

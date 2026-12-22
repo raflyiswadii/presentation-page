@@ -2,9 +2,11 @@
 
 import { motion, type Variants } from "framer-motion";
 import { CountingNumber } from "@/components/ui/CountingNumber";
+import { MaskedReveal } from "@/components/ui/MaskedReveal";
 import { MiniWeekChart } from "@/components/ui/MiniWeekChart";
 import { StijlFrame, StijlLabel } from "@/components/ui/StijlBlock";
 import { annualReport, type MonthReport } from "@/lib/annualReport";
+import { EASE_OUT } from "@/lib/motion";
 
 const container: Variants = {
   hidden: {},
@@ -13,7 +15,7 @@ const container: Variants = {
 
 const item: Variants = {
   hidden: { opacity: 0, y: 16 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.4, ease: [0.16, 1, 0.3, 1] } },
+  show: { opacity: 1, y: 0, transition: { duration: 0.4, ease: EASE_OUT } },
 };
 
 const idr = (value: number) => new Intl.NumberFormat("id-ID").format(value);
@@ -27,9 +29,18 @@ const monthTone = (month: number) => {
   return tones[(month - 1) % tones.length];
 };
 
-export default function MonthSummarySlide({ month, targetMonthly }: { month: MonthReport; targetMonthly: number }) {
+export default function MonthSummarySlide({
+  month,
+  targetMonthly,
+  targetIndividualMonthly,
+}: {
+  month: MonthReport;
+  targetMonthly: number;
+  targetIndividualMonthly: number;
+}) {
   const tone = monthTone(month.month);
-  const percentage = ((month.total / targetMonthly) * 100).toFixed(2).replace(".", ",");
+  const officePct = ((month.total / targetMonthly) * 100).toFixed(2).replace(".", ",");
+  const individualPct = ((month.total / targetIndividualMonthly) * 100).toFixed(2).replace(".", ",");
 
   const topHospitals = Object.entries(
     month.transactions.reduce<Record<string, number>>((acc, tx) => {
@@ -60,16 +71,17 @@ export default function MonthSummarySlide({ month, targetMonthly }: { month: Mon
             className={`col-span-12 flex flex-col justify-between p-5 md:col-span-7 md:border-r-2 md:p-8 ${tone}`}
           >
             <h2 className="font-display text-[clamp(2.5rem,6vw,5rem)] font-bold uppercase leading-[0.85] tracking-tighter">
-              {month.name}
+              <MaskedReveal delay={0.05}>{month.name}</MaskedReveal>
             </h2>
             <div>
               <StijlLabel>Total omzet</StijlLabel>
               <p className="mt-2 font-mono text-[clamp(1.6rem,4.5vw,3.5rem)] font-bold leading-none tabular-nums tracking-tight">
                 <CountingNumber value={month.total} formatString="rupiah" />
               </p>
-              <p className="mt-3 font-mono text-xs font-semibold uppercase tracking-[0.14em]">
-                {percentage}% dari target bulanan
-              </p>
+              <div className="mt-3 flex flex-wrap gap-x-5 gap-y-1 font-mono text-xs font-semibold uppercase tracking-[0.14em]">
+                <span>Kantor {officePct}%</span>
+                <span>Individu {individualPct}%</span>
+              </div>
             </div>
             <div className="mt-6 flex gap-2" aria-hidden="true">
               <span className="h-3 w-10 border-2 border-stijl-black bg-stijl-black" />
@@ -80,7 +92,12 @@ export default function MonthSummarySlide({ month, targetMonthly }: { month: Mon
 
           {/* Panel kanan */}
           <motion.aside variants={item} className="col-span-12 grid min-h-0 grid-rows-[minmax(0,1fr)_auto] md:col-span-5">
-            <div className="flex min-h-[9rem] flex-col border-stijl-black bg-stijl-white p-4 md:border-b-2 md:p-5">
+            <motion.div
+              initial={{ clipPath: "inset(0 0 100% 0)" }}
+              animate={{ clipPath: "inset(0 0 0% 0)" }}
+              transition={{ duration: 0.5, delay: 0.15, ease: EASE_OUT }}
+              className="flex min-h-[9rem] flex-col border-stijl-black bg-stijl-white p-4 md:border-b-2 md:p-5"
+            >
               <div className="mb-3 flex items-center justify-between">
                 <StijlLabel className="text-stijl-black/70">Omzet per minggu</StijlLabel>
                 <span className="font-mono text-[0.65rem] font-bold">Rp {idr(month.total)}</span>
@@ -88,7 +105,7 @@ export default function MonthSummarySlide({ month, targetMonthly }: { month: Mon
               <div className="min-h-[6rem] flex-1">
                 <MiniWeekChart weeklyTotals={month.weeklyTotals} tone="black" />
               </div>
-            </div>
+            </motion.div>
             <div className="border-t-2 border-stijl-black bg-stijl-white p-4 md:p-5">
               <StijlLabel className="text-stijl-black/70">Rumah sakit teratas</StijlLabel>
               <ol className="mt-3 space-y-2">

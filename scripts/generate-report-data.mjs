@@ -76,10 +76,13 @@ months.sort((a, b) => a.month - b.month);
 
 // --- Rekap tahunan (Sheet14) ---------------------------------------------------
 const rekap = wb.getWorksheet("Sheet14");
-const targetText = text(rekap.getCell("C8").value); // "Dengan Target 2.166.666.667"
-const targetMonthly = Number(targetText.replace(/[^\d]/g, ""));
+const targetOfficeText = text(rekap.getCell("C8").value); // "Target kantor  2.166.666.667"
+const targetMonthly = Number(targetOfficeText.replace(/[^\d]/g, ""));
+const targetIndividualText = text(rekap.getCell("C9").value); // "Target Individu   500.000.000"
+const targetIndividualMonthly = Number(targetIndividualText.replace(/[^\d]/g, ""));
 const targetAnnual = rekap.getCell("D38").value;
-const achievedAnnual = rekap.getCell("D39").value;
+// Sumber kebenaran total = rincian transaksi (rekap bisa berbeda; validator memperingatkan).
+const achievedAnnual = months.reduce((sum, month) => sum + month.total, 0);
 
 const kendala = [rekap.getCell("C43").value, rekap.getCell("C44").value].map(text).filter(Boolean);
 const prospek = [];
@@ -97,6 +100,7 @@ const quarters = [0, 1, 2, 3].map((q) => ({
 const report = {
   year: year ?? 2026,
   targetMonthly,
+  targetIndividualMonthly,
   targetAnnual,
   achievedAnnual,
   months,

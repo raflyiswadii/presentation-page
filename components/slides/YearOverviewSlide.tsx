@@ -20,6 +20,8 @@ const idr = (value: number) => new Intl.NumberFormat("id-ID").format(value);
 
 export default function YearOverviewSlide({ report }: { report: AnnualReport }) {
   const achievement = ((report.achievedAnnual / report.targetAnnual) * 100).toFixed(2).replace(".", ",");
+  const individualAnnualTarget = report.targetIndividualMonthly * report.months.length;
+  const individualAchievement = ((report.achievedAnnual / individualAnnualTarget) * 100).toFixed(2).replace(".", ",");
   const best = report.months.reduce((a, b) => (b.total > a.total ? b : a));
   const transactionCount = report.months.reduce((sum, month) => sum + month.count, 0);
 
@@ -64,6 +66,16 @@ export default function YearOverviewSlide({ report }: { report: AnnualReport }) 
               <p className="mt-2 font-mono text-xs text-stijl-white/60">
                 dari target Rp {idr(report.targetAnnual)} · {achievement}%
               </p>
+              <div className="mt-3 grid grid-cols-2 gap-3 border-t-2 border-stijl-white/20 pt-3 font-mono">
+                <div>
+                  <p className="text-[0.6rem] uppercase tracking-[0.16em] text-stijl-white/60">Kantor</p>
+                  <p className="mt-1 text-sm font-bold tabular-nums">{achievement}%</p>
+                </div>
+                <div>
+                  <p className="text-[0.6rem] uppercase tracking-[0.16em] text-stijl-white/60">Individu</p>
+                  <p className="mt-1 text-sm font-bold tabular-nums">{individualAchievement}%</p>
+                </div>
+              </div>
             </div>
             <div className="grid flex-1 grid-cols-2">
               <div className="flex flex-col justify-between border-r-2 border-stijl-black bg-stijl-yellow p-4 md:p-5">

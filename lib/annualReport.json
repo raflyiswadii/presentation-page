@@ -1,6 +1,7 @@
 {
   "year": 2026,
   "targetMonthly": 2166666667,
+  "targetIndividualMonthly": 500000000,
   "targetAnnual": 26000000000,
   "achievedAnnual": 4851198801,
   "months": [

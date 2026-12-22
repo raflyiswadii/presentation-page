@@ -26,6 +26,8 @@ const quarterStyles = [
 
 export default function YearSummarySlide({ report }: { report: AnnualReport }) {
   const achievement = ((report.achievedAnnual / report.targetAnnual) * 100).toFixed(2).replace(".", ",");
+  const individualAnnualTarget = report.targetIndividualMonthly * report.months.length;
+  const individualAchievement = ((report.achievedAnnual / individualAnnualTarget) * 100).toFixed(2).replace(".", ",");
 
   return (
     <div className="h-full min-h-0 p-2 md:p-4">
@@ -52,12 +54,16 @@ export default function YearSummarySlide({ report }: { report: AnnualReport }) {
             </p>
             <div className="mt-4 grid grid-cols-2 gap-3 border-t-2 border-stijl-white/20 pt-3">
               <div>
-                <p className="font-mono text-[0.6rem] uppercase tracking-[0.16em] text-stijl-white/60">Target</p>
-                <p className="mt-1 font-mono text-xs font-bold tabular-nums">Rp {idr(report.targetAnnual)}</p>
+                <p className="font-mono text-[0.6rem] uppercase tracking-[0.16em] text-stijl-white/60">
+                  Kantor · Rp {idr(report.targetAnnual)}
+                </p>
+                <p className="mt-1 font-display text-xl font-bold leading-none">{achievement}%</p>
               </div>
               <div>
-                <p className="font-mono text-[0.6rem] uppercase tracking-[0.16em] text-stijl-white/60">Tercapai</p>
-                <p className="mt-1 font-display text-xl font-bold leading-none">{achievement}%</p>
+                <p className="font-mono text-[0.6rem] uppercase tracking-[0.16em] text-stijl-white/60">
+                  Individu · Rp {idr(report.targetIndividualMonthly)}/bln
+                </p>
+                <p className="mt-1 font-display text-xl font-bold leading-none">{individualAchievement}%</p>
               </div>
             </div>
           </motion.section>

@@ -28,3 +28,24 @@ body {
   user-select: text;
   -webkit-touch-callout: default;
 }
+
+/* Motion: marquee ticker (lihat DESIGN.md "Motion System") */
+@keyframes stijl-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: stijl-marquee 26s linear infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}

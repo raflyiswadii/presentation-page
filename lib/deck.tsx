@@ -14,7 +14,13 @@ export function buildDeck(report: AnnualReport): DeckSlide[] {
       section: month.name,
       title: `Ringkasan ${month.name}`,
       subtitle: `${month.count} transaksi`,
-      content: <MonthSummarySlide month={month} targetMonthly={report.targetMonthly} />,
+      content: (
+        <MonthSummarySlide
+          month={month}
+          targetMonthly={report.targetMonthly}
+          targetIndividualMonthly={report.targetIndividualMonthly}
+        />
+      ),
     },
     {
       key: `month-${month.month}-transactions`,
