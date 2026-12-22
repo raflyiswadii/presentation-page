@@ -11,6 +11,7 @@ import {
   type Variants,
 } from "framer-motion";
 import { DeckFooter, DeckHeader } from "./DeckChrome";
+import DeckCurtain from "./DeckCurtain";
 
 export type DeckSlide = {
   key: string;
@@ -33,6 +34,7 @@ type Position = { current: number; direction: number };
 
 export default function PresentationViewer({ slides }: { slides: DeckSlide[] }) {
   const [position, setPosition] = useState<Position>({ current: 0, direction: 1 });
+  const [curtainDone, setCurtainDone] = useState(false);
   const total = slides.length;
   const dragControls = useDragControls();
   const reduceMotion = useReducedMotion();
@@ -131,6 +133,8 @@ export default function PresentationViewer({ slides }: { slides: DeckSlide[] }) 
         </div>
 
         <DeckFooter index={current} total={total} onPrev={prevSlide} onNext={nextSlide} />
+
+        {!curtainDone && !reduceMotion && <DeckCurtain onDone={() => setCurtainDone(true)} />}
       </div>
     </MotionConfig>
   );

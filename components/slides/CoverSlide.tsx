@@ -42,7 +42,7 @@ export default function CoverSlide({ report }: { report: AnnualReport }) {
           {/* Blok judul putih */}
           <motion.div
             variants={item}
-            className="col-span-12 flex flex-col justify-between gap-6 border-b-2 border-stijl-black bg-stijl-white p-5 md:col-span-8 md:row-span-4 md:border-r-2 md:p-8"
+            className="col-span-12 flex flex-col justify-between gap-6 border-b-2 border-stijl-black bg-stijl-white p-5 md:col-span-8 md:row-span-5 md:border-r-2 md:p-8"
           >
             <h1 className="break-words font-display text-[clamp(2rem,8vw,6rem)] font-bold uppercase leading-[0.85] tracking-tighter">
               <MaskedReveal delay={0.05}>Laporan</MaskedReveal>
@@ -75,10 +75,10 @@ export default function CoverSlide({ report }: { report: AnnualReport }) {
 
         {/* Ticker editorial */}
         <div className="overflow-hidden border-t-2 border-stijl-black bg-stijl-black py-1.5 text-stijl-white" aria-hidden="true">
-          <div className="marquee-track flex w-max items-center gap-6 font-mono text-[0.6rem] font-semibold uppercase tracking-[0.2em]">
+          <div className="marquee-track flex w-max items-center font-mono text-[0.6rem] font-semibold uppercase tracking-[0.2em]">
             {[0, 1].flatMap((dup) =>
               marqueeLabels(report.year).map((label, index) => (
-                <span key={`${dup}-${index}`} className="flex items-center gap-6 whitespace-nowrap">
+                <span key={`${dup}-${index}`} className="flex items-center gap-6 whitespace-nowrap pr-6">
                   {label}
                   <span
                     className={`inline-block h-2 w-2 ${["bg-stijl-red", "bg-stijl-blue", "bg-stijl-yellow"][index % 3]}`}
